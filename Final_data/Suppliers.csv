@@ -1,0 +1,101 @@
+SupplierID,SupplierName,SupplierType,City,Region,ContactPerson,PhoneNumber,PaymentTerms,SupplierRating,SupplierStatus
+SUP0001,Zanzibar Distributors Ltd (Major),Imported Goods,Mpwapwa,Dodoma,Karim Senga,+255 669 771088,Net 45,4.4,Active
+SUP0002,Mwanza Food Industries (Major),Dairy Supplier,Ubungo,Dar Es Salaam,Frank Mbwambo,+255 637 774079,Net 15,3.9,Active
+SUP0003,Pwani Import Export (Major),Stationery,Lindi,Mtwara,Rehema Mrema,+255 775 214975,Net 30,3.5,Inactive
+SUP0004,Mbeya Trading Co. (Major),Frozen Foods,Hai,Kilimanjaro,Ally Mchome,+255 653 555884,Net 15,4.8,Active
+SUP0005,Mbeya Company Ltd (Major),Beverage Distributor,Rungwe,Mbeya,Salim Kikwete,+255 730 728038,Net 45,4.5,Active
+SUP0006,East Africa Distributors Ltd (Major),Personal Care,Mpwapwa,Dodoma,Hawa Mwakalukwa,+255 726 598369,Cash On Delivery,4.0,Inactive
+SUP0007,Serengeti Food Industries (Major),Stationery,Rombo,Kilimanjaro,Stella Kikwete,+255 766 359947,Cash On Delivery,4.0,Active
+SUP0008,East Africa Trading Co. (Major),Household Goods,Kigamboni,Dar Es Salaam,Zainab Kabati,+255 740 665427,Net 60,3.5,Active
+SUP0009,Mwanza Import Export (Major),Household Goods,Muheza,Tanga,Khadija Mtoi,+255 761 455784,Net 15,3.8,Active
+SUP0010,Arusha Supplies Ltd (Major),Dairy Supplier,Geita,Mwanza,Shabani Ngatunga,+255 722 197793,Net 60,3.7,Active
+SUP0011,Mwanza Trading Co.,Personal Care,Kigamboni,Dar Es Salaam,Tatu Mtove,+255 781 853305,Net 15,3.9,Active
+SUP0012,Tanzania Company Ltd,Imported Goods,Morogoro,Morogoro,Kulthum Mziray,+255 730 992697,Net 15,2.8,Active
+SUP0013,Pwani Trading Co.,Household Goods,Mpwapwa,Dodoma,Hamisi Mashaka,+255 676 314181,Net 45,2.8,Active
+SUP0014,East Africa Trading Co.,Household Goods,Stone Town,Zanzibar,Hamida Mbwambo,+255 722 630458,Net 45,2.9,Active
+SUP0015,Mbeya Trading Co.,Personal Care,Rungwe,Mbeya,Stella Kessy,+255 727 878480,Cash On Delivery,4.3,Active
+SUP0016,Arusha Food Industries,Dairy Supplier,Rungwe,Mbeya,Hassan Mzee,+255 764 449759,Net 7,3.9,Active
+SUP0017,East Africa Wholesale,Bakery,Dar Es Salaam,Dar Es Salaam,Saidi Kikwete,+255 680 233636,Net 15,3.1,Active
+SUP0018,Pwani Wholesale,Snacks & Confectionery,Hai,Kilimanjaro,Mzee Swai,+255 732 872343,Net 7,4.3,Active
+SUP0019,East Africa Import Export,Household Goods,Sengerema,Mwanza,Mzee Lugendo,+255 635 420015,Net 30,3.0,Active
+SUP0020,Dar Ltd,Food Distributor,Monduli,Arusha,Stella Mchome,+255 613 287241,Net 30,3.6,Active
+SUP0021,Pwani Ltd,Bakery,Kilosa,Morogoro,Iddi Mbwambo,+255 715 557239,Net 60,4.9,Inactive
+SUP0022,East Africa Food Industries,Imported Goods,Lindi,Mtwara,Stella Magufuli,+255 747 233470,Net 7,4.0,Active
+SUP0023,Zanzibar Food Industries,Snacks & Confectionery,Moshi,Kilimanjaro,Hamisi Mashaka,+255 651 563638,Net 7,4.1,Active
+SUP0024,East Africa Supplies Ltd,Produce,Lindi,Mtwara,Rehema Temesgen,+255 728 598216,Net 60,3.9,Active
+SUP0025,Mwanza Supplies Ltd,Food Distributor,Muheza,Tanga,Nassor Mushi,+255 723 943170,Cash On Delivery,4.8,Active
+SUP0026,Mbeya Ltd,Produce,Geita,Mwanza,Editha Kavana,+255 764 567574,Net 45,3.1,Active
+SUP0027,Serengeti Food Industries,Butchery,Hai,Kilimanjaro,Zainab Rwego,+255 644 666390,Net 7,4.3,Active
+SUP0028,Mbeya Enterprises,Produce,Muheza,Tanga,Fatma Josephat,+255 784 120480,Net 30,3.2,Active
+SUP0029,Mbeya Company Ltd,Cleaning Supplies,Pangani,Tanga,Ndugu Ngowi,+255 744 507746,Net 15,3.7,Active
+SUP0030,Tanzania Import Export,Produce,Newala,Mtwara,Hassan Sokoine,+255 727 372793,Net 45,4.4,Active
+SUP0031,East Africa Enterprises,Snacks & Confectionery,Muheza,Tanga,Mbwana Mchome,+255 738 171951,Net 30,3.0,Active
+SUP0032,Kilimanjaro Enterprises,Snacks & Confectionery,Mwanza,Mwanza,Rajabu Josephat,+255 769 735324,Net 15,2.8,Active
+SUP0033,Mwanza Import Export,Bakery,Rungwe,Mbeya,Hassan Mashaka,+255 748 729577,Cash On Delivery,4.2,Active
+SUP0034,Mwanza Enterprises,Stationery,Morogoro,Morogoro,Hamisi Kikwete,+255 768 869440,Cash On Delivery,3.7,Active
+SUP0035,Dar Supplies Ltd,Produce,Lindi,Mtwara,Emmanuel Kavana,+255 782 800646,Net 45,3.7,Active
+SUP0036,Zanzibar Company Ltd,Cleaning Supplies,Kyela,Mbeya,Nasra Mushi,+255 776 855053,Net 60,4.3,Active
+SUP0037,Zanzibar Supplies Ltd,Cleaning Supplies,Dar Es Salaam,Dar Es Salaam,Grace Senga,+255 684 680358,Cash On Delivery,3.4,Active
+SUP0038,Serengeti Distributors Ltd,Beverage Distributor,Kyela,Mbeya,Mussa Mlay,+255 778 874483,Net 15,3.1,Active
+SUP0039,Mbeya Wholesale,Stationery,Kinondoni,Dar Es Salaam,Fatma Mtoi,+255 726 889359,Net 45,3.7,Active
+SUP0040,Arusha Distributors Ltd,Beverage Distributor,Ubungo,Dar Es Salaam,Iddi Mwanri,+255 719 256445,Net 15,3.9,Active
+SUP0041,Serengeti Ltd,Snacks & Confectionery,Newala,Mtwara,Zuhura Kavana,+255 685 696251,Net 15,3.0,Active
+SUP0042,Kilimanjaro Ltd,Cleaning Supplies,Mwanza,Mwanza,Baraka Mushi,+255 667 405407,Net 60,4.2,Inactive
+SUP0043,Serengeti Import Export,Produce,Newala,Mtwara,Karim Ngowi,+255 729 162535,Net 30,4.2,Active
+SUP0044,Mbeya Enterprises,Snacks & Confectionery,Rungwe,Mbeya,Zainab Mfugale,+255 751 362529,Net 7,3.2,Active
+SUP0045,Mbeya Enterprises,Imported Goods,Geita,Mwanza,Halima Mashaka,+255 672 464863,Net 30,2.9,Active
+SUP0046,Mwanza Ltd,Imported Goods,Stone Town,Zanzibar,Shabani Shirima,+255 750 910075,Cash On Delivery,3.5,Active
+SUP0047,Arusha Enterprises,Imported Goods,Ifakara,Morogoro,Frank Malya,+255 626 832168,Cash On Delivery,3.1,Active
+SUP0048,Mbeya Import Export,Butchery,Moshi,Kilimanjaro,Joseph Mlay,+255 625 851413,Net 60,3.1,Active
+SUP0049,Pwani Ltd,Cleaning Supplies,Tanga,Tanga,Mzee Mwakalukwa,+255 753 380150,Net 45,4.0,Inactive
+SUP0050,Arusha Ltd,Stationery,Zanzibar City,Zanzibar,Neema Mkapa,+255 679 437408,Net 60,4.6,Active
+SUP0051,Arusha Import Export,Produce,Ifakara,Morogoro,Stella Mrosso,+255 726 718849,Net 30,4.8,Active
+SUP0052,Kilimanjaro Distributors Ltd,Bakery,Geita,Mwanza,Dorothy Komba,+255 760 184216,Net 7,4.7,Active
+SUP0053,Pwani Distributors Ltd,Produce,Moshi,Kilimanjaro,Nassor Rwego,+255 739 897305,Net 15,3.2,Active
+SUP0054,Zanzibar General Traders,Dairy Supplier,Morogoro,Morogoro,Mwajuma Mrosso,+255 762 814919,Net 30,4.7,Active
+SUP0055,Pwani Wholesale,Personal Care,Kondoa,Dodoma,Shabani Mzee,+255 742 109853,Net 7,2.9,Active
+SUP0056,Zanzibar Import Export,Stationery,Ifakara,Morogoro,Zuhura Kahema,+255 735 348728,Net 45,3.2,Inactive
+SUP0057,Tanzania Company Ltd,Stationery,Muheza,Tanga,Ernest Mfugale,+255 739 940886,Net 45,4.4,Active
+SUP0058,East Africa Trading Co.,Cleaning Supplies,Sengerema,Mwanza,Dorothy Kavana,+255 756 237795,Net 60,3.0,Active
+SUP0059,Mbeya Food Industries,Snacks & Confectionery,Ifakara,Morogoro,Emmanuel Lugendo,+255 653 178957,Cash On Delivery,2.7,Active
+SUP0060,East Africa Enterprises,Stationery,Rungwe,Mbeya,Stella Komba,+255 784 807617,Net 15,2.7,Active
+SUP0061,Mwanza Distributors Ltd,Butchery,Rungwe,Mbeya,Juma Massawe,+255 748 346205,Net 60,4.2,Active
+SUP0062,Pwani Wholesale,Produce,Hai,Kilimanjaro,Biasha Kessy,+255 688 134305,Net 60,4.6,Active
+SUP0063,Dar Trading Co.,Food Distributor,Ifakara,Morogoro,Tatu Temesgen,+255 721 322409,Net 45,5.0,Active
+SUP0064,Mbeya Supplies Ltd,Dairy Supplier,Dodoma,Dodoma,Saidi Ngowi,+255 752 390743,Cash On Delivery,4.5,Active
+SUP0065,Tanzania General Traders,Cleaning Supplies,Kigamboni,Dar Es Salaam,Rajabu Nyerere,+255 712 232915,Net 30,3.6,Active
+SUP0066,Arusha Ltd,Butchery,Mtwara,Mtwara,Bakari Massawe,+255 768 132663,Net 7,3.7,Active
+SUP0067,Dar Company Ltd,Produce,Arusha,Arusha,Hassan Mrema,+255 784 846746,Cash On Delivery,3.6,Active
+SUP0068,Mbeya Supplies Ltd,Butchery,Karatu,Arusha,Zuhura Ngowi,+255 653 536196,Net 45,3.1,Inactive
+SUP0069,East Africa Distributors Ltd,Imported Goods,Zanzibar City,Zanzibar,Hamisi Kessy,+255 757 714953,Net 30,3.4,Active
+SUP0070,Tanzania Food Industries,Bakery,Pangani,Tanga,Neema Kessy,+255 783 788637,Cash On Delivery,2.8,Active
+SUP0071,Mbeya Company Ltd,Bakery,Kondoa,Dodoma,Bakari Malya,+255 744 899444,Net 30,4.7,Active
+SUP0072,Kilimanjaro Trading Co.,Snacks & Confectionery,Tanga,Tanga,Mbwana Mziray,+255 658 457455,Cash On Delivery,2.7,Active
+SUP0073,Tanzania Distributors Ltd,Bakery,Sengerema,Mwanza,Zuhura Sokoine,+255 687 386436,Net 60,3.2,Active
+SUP0074,Zanzibar Trading Co.,Personal Care,Mkoani,Zanzibar,Iddi Mfugale,+255 610 321494,Net 45,2.5,Active
+SUP0075,Mwanza Ltd,Beverage Distributor,Mwanza,Mwanza,Mwinyi Ngatunga,+255 760 144357,Net 45,3.6,Active
+SUP0076,East Africa Import Export,Butchery,Muheza,Tanga,Mussa Swai,+255 789 557925,Cash On Delivery,3.8,Active
+SUP0077,Dar Supplies Ltd,Cleaning Supplies,Rungwe,Mbeya,Editha Swai,+255 724 634723,Net 7,2.9,Active
+SUP0078,Kilimanjaro Company Ltd,Imported Goods,Mbeya,Mbeya,Jafari Mwakalukwa,+255 769 896788,Net 45,3.6,Active
+SUP0079,Pwani Trading Co.,Beverage Distributor,Kyela,Mbeya,Kulthum Mwakalukwa,+255 749 159653,Net 7,4.9,Active
+SUP0080,Mwanza Enterprises,Beverage Distributor,Newala,Mtwara,Shabani Mbwambo,+255 651 625721,Net 45,2.7,Active
+SUP0081,Arusha Enterprises,Beverage Distributor,Kigamboni,Dar Es Salaam,Abdallah Kikwete,+255 659 811875,Net 45,3.9,Active
+SUP0082,Pwani Wholesale,Stationery,Rungwe,Mbeya,Zainab Mashaka,+255 749 832409,Net 7,3.3,Active
+SUP0083,Mbeya Distributors Ltd,Household Goods,Morogoro,Morogoro,Kulthum Kikwete,+255 712 324597,Net 15,2.9,Active
+SUP0084,Mbeya Ltd,Cleaning Supplies,Karatu,Arusha,Ally Mkapa,+255 626 261745,Net 60,3.5,Active
+SUP0085,Pwani Food Industries,Produce,Kondoa,Dodoma,Rehema Mchome,+255 740 485709,Net 45,3.5,Active
+SUP0086,Pwani Wholesale,Personal Care,Mwanza,Mwanza,Fatma Lugendo,+255 723 986982,Net 30,2.9,Active
+SUP0087,Mwanza Distributors Ltd,Butchery,Moshi,Kilimanjaro,Saidi Kavana,+255 754 515712,Net 30,3.1,Active
+SUP0088,Dar Wholesale,Personal Care,Karatu,Arusha,Juma Rwego,+255 627 745239,Net 15,2.9,Inactive
+SUP0089,Mwanza Distributors Ltd,Beverage Distributor,Newala,Mtwara,Rehema Kahema,+255 616 769989,Net 30,4.8,Active
+SUP0090,Mbeya Company Ltd,Imported Goods,Kinondoni,Dar Es Salaam,Shaaban Mrosso,+255 710 469954,Net 7,3.8,Active
+SUP0091,Mbeya Ltd,Household Goods,Rombo,Kilimanjaro,Iddi Lugendo,+255 659 883618,Net 7,4.1,Active
+SUP0092,Tanzania General Traders,Food Distributor,Morogoro,Morogoro,Hawa Mmbaga,+255 769 166165,Net 45,2.6,Active
+SUP0093,Zanzibar Ltd,Personal Care,Ubungo,Dar Es Salaam,Hawa Mchome,+255 714 300386,Net 30,3.4,Active
+SUP0094,Dar Wholesale,Stationery,Stone Town,Zanzibar,Grace Mwanri,+255 757 862400,Net 15,3.2,Active
+SUP0095,Zanzibar Food Industries,Stationery,Ifakara,Morogoro,Hamida Sokoine,+255 666 144412,Net 60,4.1,Active
+SUP0096,Mwanza General Traders,Bakery,Dar Es Salaam,Dar Es Salaam,Amani Mrosso,+255 787 170499,Net 60,2.6,Active
+SUP0097,Dar Enterprises,Cleaning Supplies,Stone Town,Zanzibar,Rajabu Mrema,+255 656 781113,Net 15,3.8,Active
+SUP0098,Zanzibar Enterprises,Beverage Distributor,Monduli,Arusha,Bakari Rwego,+255 772 994253,Net 7,5.0,Active
+SUP0099,Mbeya Food Industries,Household Goods,Karatu,Arusha,Khadija Swai,+255 732 227257,Net 60,3.4,Active
+SUP0100,Kilimanjaro Company Ltd,Dairy Supplier,Mkoani,Zanzibar,Hassan Kahema,+255 671 906527,Net 45,2.7,Active

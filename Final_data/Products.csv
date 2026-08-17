@@ -1,0 +1,1001 @@
+ProductID,ProductName,Category,SubCategory,Brand,UnitOfMeasure,CostPrice,SellingPrice,SupplierID,TaxRate,ReorderLevel,ProductStatus
+P0001,Rice 5Kg Premium,Food & Grocery,Rice & Grains,Pishori,5 kg,8203,11328,SUP0141,0.18,81,Active
+P0002,Rice 2Kg,Food & Grocery,Rice & Grains,Pishori,2 kg,3959,4875,SUP0121,0.18,38,Active
+P0003,Rice 1Kg,Food & Grocery,Rice & Grains,Pishori,1 kg,1991,2554,SUP0096,0.18,81,Active
+P0004,Maize Flour 5Kg,Food & Grocery,Rice & Grains,Azania,5 kg,5465,7285,SUP0028,0.18,60,Active
+P0005,Maize Flour 2Kg,Food & Grocery,Rice & Grains,Azania,2 kg,2474,3028,SUP0017,0.18,63,Active
+P0006,Maize Flour 1Kg,Food & Grocery,Rice & Grains,Azania,1 kg,1355,1724,SUP0043,0.18,86,Active
+P0007,Wheat Flour 2Kg,Food & Grocery,Rice & Grains,Mrema,2 kg,2752,3584,SUP0041,0.18,79,Active
+P0008,Beans 1Kg,Food & Grocery,Rice & Grains,Local,1 kg,2532,3139,SUP0117,0.18,75,Active
+P0009,Green Grams 500G,Food & Grocery,Rice & Grains,Local,500 g,1790,2389,SUP0053,0.18,20,Active
+P0010,Lentils 500G,Food & Grocery,Rice & Grains,Local,500 g,1564,2125,SUP0054,0.18,28,Active
+P0011,Sugar 2Kg,Food & Grocery,Sugar & Salt,Kagera,2 kg,4068,5343,SUP0150,0.18,78,Active
+P0012,Sugar 1Kg,Food & Grocery,Sugar & Salt,Kagera,1 kg,2206,2823,SUP0137,0.18,96,Active
+P0013,Sugar 500G,Food & Grocery,Sugar & Salt,Kagera,500 g,1210,1486,SUP0115,0.18,78,Active
+P0014,Salt 1Kg,Food & Grocery,Sugar & Salt,Mabibo,1 kg,625,904,SUP0080,0.18,37,Active
+P0015,Salt 500G,Food & Grocery,Sugar & Salt,Mabibo,500 g,343,490,SUP0064,0.18,38,Active
+P0016,Iodized Salt 1Kg,Food & Grocery,Sugar & Salt,Mabibo,1 kg,706,1004,SUP0121,0.18,74,Active
+P0017,Cooking Oil 5L,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,13761,17652,SUP0150,0.18,42,Active
+P0018,Cooking Oil 2L,Food & Grocery,Cooking Oil & Fats,Golden Fry,2 L,5677,7359,SUP0137,0.18,77,Active
+P0019,Cooking Oil 1L,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,3344,4096,SUP0100,0.18,44,Active
+P0020,Cooking Oil 500Ml,Food & Grocery,Cooking Oil & Fats,Golden Fry,500 ml,1827,2287,SUP0141,0.18,82,Active
+P0021,Vegetable Oil 1L,Food & Grocery,Cooking Oil & Fats,Soya,1 L,2996,3802,SUP0124,0.18,23,Active
+P0022,Ghee 400G,Food & Grocery,Cooking Oil & Fats,Lato,400 g,6364,8089,SUP0062,0.18,88,Active
+P0023,Margarine 500G,Food & Grocery,Cooking Oil & Fats,Blue Band,500 g,2818,3658,SUP0128,0.18,83,Active
+P0024,Fresh Milk 1L,Food & Grocery,Dairy & Eggs,Tanga Fresh,1 L,1813,2366,SUP0031,0.18,89,Active
+P0025,Fresh Milk 500Ml,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1004,1320,SUP0102,0.18,76,Active
+P0026,Pasteurized Milk 1L,Food & Grocery,Dairy & Eggs,Lato,1 L,1920,2549,SUP0122,0.18,51,Active
+P0027,Yoghurt 500Ml,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,2188,2774,SUP0016,0.18,31,Active
+P0028,Yoghurt 250Ml,Food & Grocery,Dairy & Eggs,Tanga Fresh,250 ml,1233,1476,SUP0032,0.18,95,Active
+P0029,Butter 250G,Food & Grocery,Dairy & Eggs,Lato,250 g,3383,4304,SUP0122,0.18,46,Active
+P0030,Cheese 200G,Food & Grocery,Dairy & Eggs,President,200 g,4833,6011,SUP0020,0.18,96,Active
+P0031,Eggs Tray 30,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,9431,11356,SUP0089,0.18,93,Active
+P0032,Bread 600G,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1572,1920,SUP0143,0.18,32,Active
+P0033,Bread 400G,Food & Grocery,Bread & Bakery,Supa Loaf,400 g,1146,1441,SUP0118,0.18,36,Active
+P0034,Bread Brown 600G,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1657,2126,SUP0033,0.18,51,Active
+P0035,Buns 6-Pack,Food & Grocery,Bread & Bakery,Daily Bread,6 pieces,1198,1506,SUP0115,0.18,54,Active
+P0036,Cakes Chocolate,Food & Grocery,Bread & Bakery,Golden Swan,400 g,3483,4435,SUP0107,0.18,31,Active
+P0037,Doughnuts 4-Pack,Food & Grocery,Bread & Bakery,Daily Bread,4 pieces,1835,2352,SUP0073,0.18,78,Discontinued
+P0038,Croissant,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,806,1124,SUP0089,0.18,31,Active
+P0039,Coca Cola 500Ml,Food & Grocery,Beverages,Coca Cola,500 ml,709,1011,SUP0128,0.18,28,Active
+P0040,Coca Cola 1.5L,Food & Grocery,Beverages,Coca Cola,1.5 L,1749,2290,SUP0115,0.18,47,Active
+P0041,Coca Cola 2L,Food & Grocery,Beverages,Coca Cola,2 L,2478,2970,SUP0089,0.18,93,Active
+P0042,Fanta Orange 500Ml,Food & Grocery,Beverages,Coca Cola,500 ml,720,1023,SUP0137,0.18,26,Active
+P0043,Sprite 500Ml,Food & Grocery,Beverages,Coca Cola,500 ml,666,1025,SUP0128,0.18,40,Active
+P0044,Pepsi 500Ml,Food & Grocery,Beverages,Pepsi,500 ml,734,945,SUP0002,0.18,36,Active
+P0045,Pepsi 1.5L,Food & Grocery,Beverages,Pepsi,1.5 L,1642,2257,SUP0080,0.18,55,Active
+P0046,Mirinda 500Ml,Food & Grocery,Beverages,Pepsi,500 ml,682,942,SUP0102,0.18,41,Active
+P0047,Mountain Dew 500Ml,Food & Grocery,Beverages,Pepsi,500 ml,818,1066,SUP0081,0.18,74,Active
+P0048,Mineral Water 1.5L,Food & Grocery,Beverages,Uhai,1.5 L,760,1098,SUP0028,0.18,36,Active
+P0049,Mineral Water 500Ml,Food & Grocery,Beverages,Uhai,500 ml,407,533,SUP0147,0.18,63,Active
+P0050,Mineral Water 500Ml,Food & Grocery,Beverages,Dasani,500 ml,458,599,SUP0122,0.18,49,Active
+P0051,Mineral Water 500Ml,Food & Grocery,Beverages,Salama,500 ml,384,545,SUP0030,0.18,58,Active
+P0052,Mineral Water 5L,Food & Grocery,Beverages,Uhai,5 L,2231,2829,SUP0035,0.18,28,Active
+P0053,Orange Juice 1L,Food & Grocery,Beverages,Pick N Peel,1 L,3538,4311,SUP0004,0.18,64,Active
+P0054,Mango Juice 1L,Food & Grocery,Beverages,Pick N Peel,1 L,3646,4430,SUP0040,0.18,76,Active
+P0055,Passion Juice 500Ml,Food & Grocery,Beverages,Azam,500 ml,1871,2250,SUP0026,0.18,35,Active
+P0056,Azam Cola 500Ml,Food & Grocery,Beverages,Azam,500 ml,640,896,SUP0114,0.18,37,Active
+P0057,Energy Drink 250Ml,Food & Grocery,Beverages,Red Bull,250 ml,2437,3219,SUP0025,0.18,97,Active
+P0058,Energy Drink 250Ml,Food & Grocery,Beverages,Azam Power,250 ml,1552,1918,SUP0010,0.18,58,Active
+P0059,Tea Leaves 250G,Food & Grocery,Tea & Coffee,Tatepa,250 g,2131,2881,SUP0143,0.18,26,Active
+P0060,Tea Leaves 500G,Food & Grocery,Tea & Coffee,Tatepa,500 g,4197,5176,SUP0064,0.18,83,Active
+P0061,Tea Bags 100S,Food & Grocery,Tea & Coffee,Tatepa,100 bags,3509,4526,SUP0024,0.18,66,Active
+P0062,Tea Bags 50S,Food & Grocery,Tea & Coffee,Tatepa,50 bags,1977,2550,SUP0033,0.18,73,Active
+P0063,Tea Leaves 250G,Food & Grocery,Tea & Coffee,Chai Bora,250 g,1847,2465,SUP0044,0.18,29,Active
+P0064,Coffee 200G,Food & Grocery,Tea & Coffee,Africafe,200 g,3329,4324,SUP0023,0.18,27,Active
+P0065,Coffee 100G,Food & Grocery,Tea & Coffee,Africafe,100 g,2001,2519,SUP0115,0.18,84,Active
+P0066,Instant Coffee 200G,Food & Grocery,Tea & Coffee,Nescafe,200 g,4590,5459,SUP0122,0.18,88,Active
+P0067,Tomato Sauce 500G,Food & Grocery,Spices & Condiments,Azam,500 g,1759,2273,SUP0040,0.18,85,Active
+P0068,Tomato Sauce 250G,Food & Grocery,Spices & Condiments,Azam,250 g,1003,1291,SUP0040,0.18,28,Active
+P0069,Chilli Sauce 250G,Food & Grocery,Spices & Condiments,Azam,250 g,1227,1531,SUP0123,0.18,27,Active
+P0070,Soya Sauce 500Ml,Food & Grocery,Spices & Condiments,Azam,500 ml,1730,2315,SUP0123,0.18,27,Active
+P0071,Curry Powder 100G,Food & Grocery,Spices & Condiments,Sancho,100 g,1154,1619,SUP0044,0.18,21,Active
+P0072,Garlic Powder 50G,Food & Grocery,Spices & Condiments,Sancho,50 g,801,1118,SUP0098,0.18,53,Active
+P0073,Ginger Powder 50G,Food & Grocery,Spices & Condiments,Sancho,50 g,819,1124,SUP0033,0.18,35,Active
+P0074,Mixed Spices 100G,Food & Grocery,Spices & Condiments,Sancho,100 g,983,1394,SUP0010,0.18,87,Active
+P0075,Vinegar 500Ml,Food & Grocery,Spices & Condiments,Azam,500 ml,799,1100,SUP0024,0.18,27,Active
+P0076,Canned Tomatoes 400G,Food & Grocery,Canned & Packaged,Tusker,400 g,1776,2266,SUP0043,0.18,33,Active
+P0077,Canned Beans 400G,Food & Grocery,Canned & Packaged,Tusker,400 g,1945,2501,SUP0031,0.18,25,Active
+P0078,Canned Sweetcorn 340G,Food & Grocery,Canned & Packaged,Tusker,340 g,2143,2795,SUP0004,0.18,69,Active
+P0079,Canned Tuna 185G,Food & Grocery,Canned & Packaged,Star Kist,185 g,3650,4494,SUP0044,0.18,90,Active
+P0080,Canned Sardines 155G,Food & Grocery,Canned & Packaged,Rage,155 g,1458,1871,SUP0121,0.18,60,Active
+P0081,Pasta 500G,Food & Grocery,Canned & Packaged,Azam,500 g,1510,1856,SUP0024,0.18,26,Active
+P0082,Spaghetti 500G,Food & Grocery,Canned & Packaged,Bakhresa,500 g,1572,1951,SUP0147,0.18,28,Active
+P0083,Macaroni 500G,Food & Grocery,Canned & Packaged,Bakhresa,500 g,1541,1878,SUP0075,0.18,31,Active
+P0084,Peanut Butter 400G,Food & Grocery,Canned & Packaged,Freska,400 g,3454,4344,SUP0004,0.18,58,Active
+P0085,Honey 500G,Food & Grocery,Canned & Packaged,Tanzania Honey,500 g,5480,7038,SUP0067,0.18,83,Discontinued
+P0086,Biscuits Chocolate 150G,Food & Grocery,Snacks & Confectionery,Azam,150 g,1227,1504,SUP0053,0.18,51,Active
+P0087,Biscuits Cream 200G,Food & Grocery,Snacks & Confectionery,Azam,200 g,1238,1704,SUP0118,0.18,21,Discontinued
+P0088,Biscuits Ginger 200G,Food & Grocery,Snacks & Confectionery,Mcvities,200 g,1846,2282,SUP0002,0.18,59,Active
+P0089,Chocolate Bar 50G,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,1572,1890,SUP0149,0.18,27,Discontinued
+P0090,Chocolate Bar 45G,Food & Grocery,Snacks & Confectionery,Cadbury,45 g,1531,1853,SUP0038,0.18,49,Active
+P0091,Chocolate Bar 50G,Food & Grocery,Snacks & Confectionery,Tanzania,50 g,991,1330,SUP0147,0.18,78,Discontinued
+P0092,Crisps 50G,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,806,1100,SUP0025,0.18,70,Active
+P0093,Crisps 50G,Food & Grocery,Snacks & Confectionery,Azam,50 g,596,873,SUP0020,0.18,50,Active
+P0094,Popcorn 80G,Food & Grocery,Snacks & Confectionery,Azam,80 g,729,943,SUP0085,0.18,61,Active
+P0095,Wafers 100G,Food & Grocery,Snacks & Confectionery,Loacker,100 g,1752,2361,SUP0072,0.18,37,Active
+P0096,Chewing Gum,Food & Grocery,Snacks & Confectionery,Wrigley,pack,482,685,SUP0030,0.18,79,Active
+P0097,Lollipops Pack,Food & Grocery,Snacks & Confectionery,Chupa Chups,20 pieces,1505,1952,SUP0032,0.18,46,Active
+P0098,Nuts Mixed 200G,Food & Grocery,Snacks & Confectionery,Fresh,200 g,2734,3420,SUP0129,0.18,40,Active
+P0099,Cashew Nuts 200G,Food & Grocery,Snacks & Confectionery,Tanzania,200 g,5679,7082,SUP0080,0.18,25,Active
+P0100,Washing Powder 1Kg,Household,Cleaning Supplies,Omo,1 kg,4422,5657,SUP0142,0.18,51,Discontinued
+P0101,Washing Powder 2Kg,Household,Cleaning Supplies,Omo,2 kg,8511,11116,SUP0065,0.18,53,Active
+P0102,Washing Powder 500G,Household,Cleaning Supplies,Omo,500 g,2382,3181,SUP0015,0.18,77,Active
+P0103,Washing Powder 1Kg,Household,Cleaning Supplies,Tbo,1 kg,2729,3591,SUP0086,0.18,37,Active
+P0104,Bar Soap 1Kg,Household,Cleaning Supplies,Rosa,1 kg,2582,3292,SUP0009,0.18,36,Active
+P0105,Bar Soap 500G,Household,Cleaning Supplies,Rosa,500 g,1283,1713,SUP0065,0.18,30,Active
+P0106,Dishwashing Liquid 500Ml,Household,Cleaning Supplies,Sunlight,500 ml,2291,2728,SUP0036,0.18,28,Active
+P0107,Dishwashing Liquid 750Ml,Household,Cleaning Supplies,Sunlight,750 ml,2983,3715,SUP0097,0.18,62,Active
+P0108,Detergent 1L,Household,Cleaning Supplies,Jemp,1 L,2101,2871,SUP0077,0.18,75,Active
+P0109,Bleach 1L,Household,Cleaning Supplies,Jemp,1 L,1499,1886,SUP0065,0.18,74,Active
+P0110,Toilet Cleaner 750Ml,Household,Cleaning Supplies,Harpic,750 ml,2914,3452,SUP0019,0.18,77,Active
+P0111,Floor Cleaner 1L,Household,Cleaning Supplies,Mr Muscle,1 L,3034,3826,SUP0009,0.18,57,Active
+P0112,Air Freshener 300Ml,Household,Cleaning Supplies,Air Wick,300 ml,3517,4284,SUP0145,0.18,55,Active
+P0113,Toothpaste 100G,Household,Personal Care,Colgate,100 g,2133,2864,SUP0074,0.18,87,Active
+P0114,Toothpaste 75Ml,Household,Personal Care,Colgate,75 ml,1807,2233,SUP0130,0.18,68,Active
+P0115,Toothpaste 100G,Household,Personal Care,Aquafresh,100 g,1995,2542,SUP0058,0.18,64,Active
+P0116,Toothbrush,Household,Personal Care,Colgate,1 piece,1178,1479,SUP0084,0.18,23,Active
+P0117,Bath Soap 125G,Household,Personal Care,Dettol,125 g,1143,1527,SUP0029,0.18,55,Active
+P0118,Bath Soap 100G,Household,Personal Care,Geisha,100 g,802,1117,SUP0083,0.18,49,Discontinued
+P0119,Bath Soap 150G,Household,Personal Care,Protex,150 g,1267,1673,SUP0013,0.18,88,Active
+P0120,Shampoo 200Ml,Household,Personal Care,Head & Shoulders,200 ml,5630,7110,SUP0146,0.18,48,Active
+P0121,Shampoo 340Ml,Household,Personal Care,Pantene,340 ml,6427,8414,SUP0130,0.18,42,Active
+P0122,Conditioner 200Ml,Household,Personal Care,Pantene,200 ml,5399,7100,SUP0091,0.18,65,Active
+P0123,Body Lotion 400Ml,Household,Personal Care,Vaseline,400 ml,4591,5748,SUP0008,0.18,92,Active
+P0124,Body Lotion 400Ml,Household,Personal Care,Nivea,400 ml,5224,6427,SUP0091,0.18,83,Active
+P0125,Deodorant 50Ml,Household,Personal Care,Nivea,50 ml,4495,5657,SUP0015,0.18,49,Active
+P0126,Razor Blades 5-Pack,Household,Personal Care,Gillette,5 pieces,3509,4268,SUP0008,0.18,98,Active
+P0127,Sanitary Pads 14S,Household,Personal Care,Always,14 pieces,3444,4314,SUP0014,0.18,61,Active
+P0128,Tissue Paper 4-Roll,Household,Personal Care,Rosy,4 rolls,2521,3280,SUP0014,0.18,34,Active
+P0129,Tissue Paper 10-Pack,Household,Personal Care,Rosy,10 pieces,3452,4287,SUP0142,0.18,70,Active
+P0130,Cotton Buds 100S,Household,Personal Care,Johnson,100 pieces,1176,1467,SUP0055,0.18,40,Active
+P0131,Baby Diapers Medium 30S,Household,Baby Care,Pampers,30 pieces,9777,12331,SUP0074,0.18,60,Active
+P0132,Baby Diapers Large 28S,Household,Baby Care,Pampers,28 pieces,10703,13334,SUP0086,0.18,65,Active
+P0133,Baby Diapers Small 36S,Household,Baby Care,Pampers,36 pieces,9798,11912,SUP0091,0.18,57,Active
+P0134,Baby Diapers Medium 30S,Household,Baby Care,Huggies,30 pieces,9311,12651,SUP0120,0.18,93,Active
+P0135,Baby Wipes 80S,Household,Baby Care,Pampers,80 pieces,3662,4276,SUP0127,0.18,97,Active
+P0136,Baby Formula 400G,Household,Baby Care,Lactogen,400 g,8897,10324,SUP0130,0.18,92,Active
+P0137,Baby Formula 900G,Household,Baby Care,Lactogen,900 g,15907,20294,SUP0083,0.18,50,Active
+P0138,Baby Food 200G,Household,Baby Care,Cerelac,200 g,4350,5934,SUP0055,0.18,31,Active
+P0139,Baby Shampoo 200Ml,Household,Baby Care,Johnson,200 ml,4562,5934,SUP0099,0.18,77,Active
+P0140,Fresh Tomatoes 1Kg,Fresh Produce,Vegetables,Local,1 kg,1169,1753,SUP0043,0.0,52,Active
+P0141,Onions 1Kg,Fresh Produce,Vegetables,Local,1 kg,950,1489,SUP0150,0.0,73,Discontinued
+P0142,Potatoes 1Kg,Fresh Produce,Vegetables,Local,1 kg,1199,1786,SUP0067,0.0,89,Active
+P0143,Carrots 1Kg,Fresh Produce,Vegetables,Local,1 kg,1543,2009,SUP0085,0.0,48,Active
+P0144,Cabbage 1 Piece,Fresh Produce,Vegetables,Local,1 piece,1544,1944,SUP0027,0.0,22,Active
+P0145,Spinach 1 Bunch,Fresh Produce,Vegetables,Local,1 bunch,478,784,SUP0028,0.0,68,Active
+P0146,Green Peppers 500G,Fresh Produce,Vegetables,Local,500 g,1808,2354,SUP0027,0.0,31,Active
+P0147,Cucumber 1 Piece,Fresh Produce,Vegetables,Local,1 piece,831,1113,SUP0119,0.0,75,Active
+P0148,Garlic 100G,Fresh Produce,Vegetables,Local,100 g,808,1095,SUP0035,0.0,26,Active
+P0149,Ginger 100G,Fresh Produce,Vegetables,Local,100 g,628,895,SUP0043,0.0,90,Active
+P0150,Bananas 1Kg,Fresh Produce,Fruits,Local,1 kg,1506,2019,SUP0150,0.0,58,Active
+P0151,Apples 1Kg,Fresh Produce,Fruits,Imported,1 kg,3462,4513,SUP0026,0.0,82,Active
+P0152,Oranges 1Kg,Fresh Produce,Fruits,Local,1 kg,1710,2243,SUP0062,0.0,100,Active
+P0153,Mangoes 1Kg,Fresh Produce,Fruits,Local,1 kg,2399,3143,SUP0043,0.0,57,Discontinued
+P0154,Pineapple 1 Piece,Fresh Produce,Fruits,Local,1 piece,2068,2570,SUP0085,0.0,70,Active
+P0155,Watermelon 1 Piece,Fresh Produce,Fruits,Local,1 piece,3417,4538,SUP0132,0.0,69,Active
+P0156,Avocado 1Kg,Fresh Produce,Fruits,Local,1 kg,2467,3189,SUP0066,0.0,53,Active
+P0157,Grapes 500G,Fresh Produce,Fruits,Imported,500 g,4376,5719,SUP0051,0.0,27,Active
+P0158,Passion Fruit 1Kg,Fresh Produce,Fruits,Local,1 kg,3050,3705,SUP0140,0.0,64,Active
+P0159,Pawpaw 1 Piece,Fresh Produce,Fruits,Local,1 piece,2094,2613,SUP0067,0.0,90,Active
+P0160,Chicken Whole 1Kg,Fresh Produce,Meat & Fish,Local Farm,1 kg,5675,6965,SUP0066,0.0,88,Active
+P0161,Chicken Drumsticks 1Kg,Fresh Produce,Meat & Fish,Local Farm,1 kg,6043,7381,SUP0085,0.0,58,Active
+P0162,Beef 1Kg,Fresh Produce,Meat & Fish,Local Butchery,1 kg,6674,9038,SUP0140,0.0,86,Active
+P0163,Goat Meat 1Kg,Fresh Produce,Meat & Fish,Local Butchery,1 kg,8386,9788,SUP0132,0.0,77,Active
+P0164,Frozen Fish 1Kg,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,5759,7129,SUP0035,0.0,36,Active
+P0165,Prawns 500G,Fresh Produce,Meat & Fish,Indian Ocean,500 g,8915,10957,SUP0027,0.0,100,Active
+P0166,Sausages 500G,Fresh Produce,Meat & Fish,Victoria Foods,500 g,4391,5942,SUP0119,0.0,28,Active
+P0167,Minced Beef 1Kg,Fresh Produce,Meat & Fish,Local Butchery,1 kg,7423,9400,SUP0105,0.0,55,Active
+P0168,Bacon 250G,Fresh Produce,Meat & Fish,Victoria Foods,250 g,5657,7051,SUP0024,0.0,86,Active
+P0169,Frozen Chicken 1Kg,Fresh Produce,Meat & Fish,Goldvest,1 kg,5948,7341,SUP0028,0.0,95,Active
+P0170,Exercise Book 200Pg,Stationery,School & Office,Campaign,1 piece,1250,1505,SUP0022,0.18,32,Active
+P0171,Exercise Book 96Pg,Stationery,School & Office,Campaign,1 piece,830,1124,SUP0095,0.18,53,Active
+P0172,Exercise Book 48Pg,Stationery,School & Office,Campaign,1 piece,503,698,SUP0090,0.18,42,Active
+P0173,Pencil Hb,Stationery,School & Office,Staedtler,1 piece,303,454,SUP0034,0.18,71,Active
+P0174,Pen Blue,Stationery,School & Office,Bic,1 piece,356,486,SUP0057,0.18,80,Active
+P0175,Pen Blue 10-Pack,Stationery,School & Office,Bic,10 pieces,2380,3260,SUP0060,0.18,58,Active
+P0176,Eraser,Stationery,School & Office,Staedtler,1 piece,207,353,SUP0090,0.18,49,Active
+P0177,Ruler 30Cm,Stationery,School & Office,Helix,1 piece,497,713,SUP0138,0.18,54,Active
+P0178,Sharpener,Stationery,School & Office,Helix,1 piece,304,441,SUP0113,0.18,47,Active
+P0179,A4 Paper Ream 500S,Stationery,School & Office,Double A,500 sheets,8704,11171,SUP0078,0.18,67,Active
+P0180,A4 Paper Ream 500S,Stationery,School & Office,Bic,500 sheets,7718,9252,SUP0094,0.18,84,Active
+P0181,School Bag,Stationery,School & Office,Puma,1 piece,15526,19432,SUP0144,0.18,23,Active
+P0182,Geometry Set,Stationery,School & Office,Helix,1 set,3617,4333,SUP0045,0.18,78,Active
+P0183,Colored Pencils 12S,Stationery,School & Office,Faber Castell,12 pieces,3571,4340,SUP0060,0.18,79,Active
+P0184,Glue Stick 20G,Stationery,School & Office,Pritt,20 g,1250,1516,SUP0125,0.18,50,Active
+P0185,Mangoes 1Kg Economy,Fresh Produce,Fruits,Local,1 kg,1838,2617,SUP0043,0.0,95,Active
+P0186,Chocolate Bar 50G Large,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,2761,3594,SUP0149,0.18,31,Active
+P0187,Cashew Nuts 200G Mini,Food & Grocery,Snacks & Confectionery,Tanzania,200 g,4227,5767,SUP0080,0.18,47,Active
+P0188,Sausages 500G Large,Fresh Produce,Meat & Fish,Victoria Foods,500 g,6659,8682,SUP0119,0.0,72,Active
+P0189,Pen Blue 10-Pack Mini,Stationery,School & Office,Bic,10 pieces,2882,3678,SUP0060,0.18,42,Active
+P0190,Rice 1Kg Large,Food & Grocery,Rice & Grains,Pishori,1 kg,1749,2467,SUP0096,0.18,59,Active
+P0191,Geometry Set Mini Pack,Stationery,School & Office,Helix,1 set,3302,4718,SUP0045,0.18,64,Active
+P0192,Azam Cola 500Ml Economy,Food & Grocery,Beverages,Azam,500 ml,610,826,SUP0114,0.18,99,Active
+P0193,Yoghurt 500Ml Mini,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,2772,3832,SUP0016,0.18,67,Active
+P0194,Mangoes 1Kg Jumbo,Fresh Produce,Fruits,Local,1 kg,2216,3073,SUP0043,0.0,81,Active
+P0195,Curry Powder 100G Mini Pack,Food & Grocery,Spices & Condiments,Sancho,100 g,1139,1486,SUP0044,0.18,58,Active
+P0196,Baby Diapers Small 36S Large,Household,Baby Care,Pampers,36 pieces,18121,25570,SUP0091,0.18,96,Active
+P0197,Spaghetti 500G Mini Pack,Food & Grocery,Canned & Packaged,Bakhresa,500 g,1115,1399,SUP0147,0.18,83,Discontinued
+P0198,Tomato Sauce 500G Economy,Food & Grocery,Spices & Condiments,Azam,500 g,1947,2720,SUP0040,0.18,94,Active
+P0199,Cucumber 1 Piece Large,Fresh Produce,Vegetables,Local,1 piece,843,1174,SUP0119,0.0,88,Active
+P0200,Conditioner 200Ml Mini Pack,Household,Personal Care,Pantene,200 ml,5602,7338,SUP0091,0.18,41,Active
+P0201,Carrots 1Kg Large,Fresh Produce,Vegetables,Local,1 kg,1451,1950,SUP0085,0.0,53,Active
+P0202,Cabbage 1 Piece Large,Fresh Produce,Vegetables,Local,1 piece,2965,4239,SUP0027,0.0,31,Active
+P0203,Energy Drink 250Ml Mini Pack,Food & Grocery,Beverages,Azam Power,250 ml,2804,3740,SUP0010,0.18,62,Active
+P0204,Bananas 1Kg Family Pack,Fresh Produce,Fruits,Local,1 kg,1800,2292,SUP0150,0.0,26,Active
+P0205,Bananas 1Kg Jumbo,Fresh Produce,Fruits,Local,1 kg,2886,3648,SUP0150,0.0,44,Active
+P0206,Pen Blue 10-Pack Economy,Stationery,School & Office,Bic,10 pieces,3081,4105,SUP0060,0.18,39,Active
+P0207,Mineral Water 5L Family Pack,Food & Grocery,Beverages,Uhai,5 L,2484,3387,SUP0035,0.18,78,Active
+P0208,Glue Stick 20G Large,Stationery,School & Office,Pritt,20 g,2085,2809,SUP0125,0.18,100,Discontinued
+P0209,Pasta 500G Mini Pack,Food & Grocery,Canned & Packaged,Azam,500 g,886,1187,SUP0024,0.18,46,Active
+P0210,Pepsi 500Ml Jumbo,Food & Grocery,Beverages,Pepsi,500 ml,1208,1628,SUP0002,0.18,31,Active
+P0211,Air Freshener 300Ml Mini Pack,Household,Cleaning Supplies,Air Wick,300 ml,4023,5373,SUP0145,0.18,81,Active
+P0212,Lentils 500G Jumbo,Food & Grocery,Rice & Grains,Local,500 g,1249,1654,SUP0054,0.18,21,Active
+P0213,Baby Formula 400G Large,Household,Baby Care,Lactogen,400 g,4687,5862,SUP0130,0.18,51,Active
+P0214,Chocolate Bar 50G Family Pack,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,1090,1446,SUP0149,0.18,95,Active
+P0215,Cooking Oil 5L Mini,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,13035,17051,SUP0150,0.18,86,Active
+P0216,Biscuits Cream 200G Economy,Food & Grocery,Snacks & Confectionery,Azam,200 g,2267,3285,SUP0118,0.18,63,Discontinued
+P0217,Razor Blades 5-Pack Family Pack,Household,Personal Care,Gillette,5 pieces,5702,7315,SUP0008,0.18,71,Active
+P0218,Energy Drink 250Ml Mini Pack,Food & Grocery,Beverages,Azam Power,250 ml,3068,3964,SUP0010,0.18,22,Active
+P0219,Pepsi 500Ml Mini,Food & Grocery,Beverages,Pepsi,500 ml,770,1062,SUP0002,0.18,24,Active
+P0220,Frozen Fish 1Kg Family Pack,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,9541,13115,SUP0035,0.0,96,Discontinued
+P0221,Exercise Book 200Pg Mini,Stationery,School & Office,Campaign,1 piece,1850,2319,SUP0022,0.18,34,Active
+P0222,Nuts Mixed 200G Mini,Food & Grocery,Snacks & Confectionery,Fresh,200 g,3611,4856,SUP0129,0.18,39,Active
+P0223,Eraser Mini Pack,Stationery,School & Office,Staedtler,1 piece,106,141,SUP0090,0.18,32,Active
+P0224,Soya Sauce 500Ml Jumbo,Food & Grocery,Spices & Condiments,Azam,500 ml,2436,3111,SUP0123,0.18,33,Active
+P0225,Pawpaw 1 Piece Mini,Fresh Produce,Fruits,Local,1 piece,1934,2721,SUP0067,0.0,83,Active
+P0226,Mineral Water 5L Family Pack,Food & Grocery,Beverages,Uhai,5 L,3898,5631,SUP0035,0.18,65,Active
+P0227,Canned Tomatoes 400G Large,Food & Grocery,Canned & Packaged,Tusker,400 g,992,1338,SUP0043,0.18,46,Active
+P0228,Body Lotion 400Ml Family Pack,Household,Personal Care,Nivea,400 ml,4449,5572,SUP0091,0.18,31,Active
+P0229,Cucumber 1 Piece Mini Pack,Fresh Produce,Vegetables,Local,1 piece,1031,1484,SUP0119,0.0,85,Active
+P0230,Pasteurized Milk 1L Family Pack,Food & Grocery,Dairy & Eggs,Lato,1 L,2815,3775,SUP0122,0.18,57,Active
+P0231,Sugar 500G Mini,Food & Grocery,Sugar & Salt,Kagera,500 g,2080,2963,SUP0115,0.18,57,Active
+P0232,Pen Blue Family Pack,Stationery,School & Office,Bic,1 piece,405,515,SUP0057,0.18,25,Active
+P0233,Cakes Chocolate Mini Pack,Food & Grocery,Bread & Bakery,Golden Swan,400 g,5122,6739,SUP0107,0.18,76,Discontinued
+P0234,Chilli Sauce 250G Mini Pack,Food & Grocery,Spices & Condiments,Azam,250 g,784,1107,SUP0123,0.18,43,Active
+P0235,Washing Powder 1Kg Economy,Household,Cleaning Supplies,Tbo,1 kg,2477,3287,SUP0086,0.18,81,Active
+P0236,Minced Beef 1Kg Large,Fresh Produce,Meat & Fish,Local Butchery,1 kg,4970,6904,SUP0105,0.0,27,Discontinued
+P0237,Coca Cola 2L Mini,Food & Grocery,Beverages,Coca Cola,2 L,2785,3810,SUP0089,0.18,92,Active
+P0238,Mountain Dew 500Ml Jumbo,Food & Grocery,Beverages,Pepsi,500 ml,874,1155,SUP0081,0.18,23,Active
+P0239,Bread Brown 600G Economy,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,3116,3965,SUP0033,0.18,72,Active
+P0240,Cooking Oil 5L Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,20400,25550,SUP0150,0.18,87,Active
+P0241,Garlic 100G Mini Pack,Fresh Produce,Vegetables,Local,100 g,1088,1572,SUP0035,0.0,63,Active
+P0242,Ruler 30Cm Mini Pack,Stationery,School & Office,Helix,1 piece,709,947,SUP0138,0.18,51,Active
+P0243,Exercise Book 200Pg Mini Pack,Stationery,School & Office,Campaign,1 piece,1827,2338,SUP0022,0.18,91,Active
+P0244,Grapes 500G Mini,Fresh Produce,Fruits,Imported,500 g,2264,3253,SUP0051,0.0,84,Active
+P0245,Sanitary Pads 14S Large,Household,Personal Care,Always,14 pieces,2108,2842,SUP0014,0.18,50,Active
+P0246,Garlic Powder 50G Mini,Food & Grocery,Spices & Condiments,Sancho,50 g,1009,1372,SUP0098,0.18,68,Active
+P0247,Tea Bags 100S Mini,Food & Grocery,Tea & Coffee,Tatepa,100 bags,4170,5880,SUP0024,0.18,77,Active
+P0248,Tissue Paper 4-Roll Economy,Household,Personal Care,Rosy,4 rolls,2455,3550,SUP0014,0.18,22,Active
+P0249,Dishwashing Liquid 500Ml Mini,Household,Cleaning Supplies,Sunlight,500 ml,3060,3825,SUP0036,0.18,31,Active
+P0250,Pawpaw 1 Piece Mini Pack,Fresh Produce,Fruits,Local,1 piece,2003,2707,SUP0067,0.0,46,Active
+P0251,Bath Soap 125G Family Pack,Household,Personal Care,Dettol,125 g,1194,1505,SUP0029,0.18,48,Active
+P0252,Honey 500G Jumbo,Food & Grocery,Canned & Packaged,Tanzania Honey,500 g,9048,12395,SUP0067,0.18,66,Active
+P0253,Cheese 200G Mini,Food & Grocery,Dairy & Eggs,President,200 g,7921,10252,SUP0020,0.18,63,Active
+P0254,Goat Meat 1Kg Family Pack,Fresh Produce,Meat & Fish,Local Butchery,1 kg,11082,14681,SUP0132,0.0,33,Active
+P0255,Sprite 500Ml Economy,Food & Grocery,Beverages,Coca Cola,500 ml,473,659,SUP0128,0.18,72,Active
+P0256,Grapes 500G Large,Fresh Produce,Fruits,Imported,500 g,3419,4909,SUP0051,0.0,70,Active
+P0257,Mineral Water 500Ml Mini Pack,Food & Grocery,Beverages,Uhai,500 ml,409,573,SUP0147,0.18,25,Discontinued
+P0258,Pencil Hb Jumbo,Stationery,School & Office,Staedtler,1 piece,207,295,SUP0034,0.18,78,Active
+P0259,Cotton Buds 100S Large,Household,Personal Care,Johnson,100 pieces,2288,2861,SUP0055,0.18,26,Active
+P0260,Floor Cleaner 1L Jumbo,Household,Cleaning Supplies,Mr Muscle,1 L,3714,5020,SUP0009,0.18,42,Active
+P0261,Pepsi 1.5L Mini Pack,Food & Grocery,Beverages,Pepsi,1.5 L,2828,3593,SUP0080,0.18,96,Active
+P0262,Macaroni 500G Jumbo,Food & Grocery,Canned & Packaged,Bakhresa,500 g,2807,3743,SUP0075,0.18,97,Active
+P0263,Coffee 200G Family Pack,Food & Grocery,Tea & Coffee,Africafe,200 g,3651,4814,SUP0023,0.18,57,Active
+P0264,Buns 6-Pack Large,Food & Grocery,Bread & Bakery,Daily Bread,6 pieces,1340,1862,SUP0115,0.18,85,Active
+P0265,A4 Paper Ream 500S Jumbo,Stationery,School & Office,Bic,500 sheets,13823,19246,SUP0094,0.18,90,Active
+P0266,Mineral Water 5L Large,Food & Grocery,Beverages,Uhai,5 L,3204,4191,SUP0035,0.18,64,Discontinued
+P0267,Bread Brown 600G Mini Pack,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,2444,3523,SUP0033,0.18,84,Active
+P0268,Frozen Fish 1Kg Family Pack,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,9015,12640,SUP0035,0.0,91,Active
+P0269,Cucumber 1 Piece Mini Pack,Fresh Produce,Vegetables,Local,1 piece,1300,1800,SUP0119,0.0,88,Active
+P0270,Bleach 1L Mini,Household,Cleaning Supplies,Jemp,1 L,1924,2414,SUP0065,0.18,38,Active
+P0271,Salt 500G Large,Food & Grocery,Sugar & Salt,Mabibo,500 g,308,433,SUP0064,0.18,56,Active
+P0272,Croissant Mini,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,1237,1619,SUP0089,0.18,89,Active
+P0273,Toothbrush Mini,Household,Personal Care,Colgate,1 piece,1677,2322,SUP0084,0.18,91,Active
+P0274,Sausages 500G Jumbo,Fresh Produce,Meat & Fish,Victoria Foods,500 g,4756,6430,SUP0119,0.0,56,Active
+P0275,Sugar 500G Economy,Food & Grocery,Sugar & Salt,Kagera,500 g,1308,1885,SUP0115,0.18,60,Discontinued
+P0276,Salt 1Kg Mini,Food & Grocery,Sugar & Salt,Mabibo,1 kg,1009,1302,SUP0080,0.18,76,Active
+P0277,Goat Meat 1Kg Mini Pack,Fresh Produce,Meat & Fish,Local Butchery,1 kg,13118,17362,SUP0132,0.0,95,Active
+P0278,Watermelon 1 Piece Large,Fresh Produce,Fruits,Local,1 piece,5686,8204,SUP0132,0.0,57,Active
+P0279,Pen Blue 10-Pack Mini,Stationery,School & Office,Bic,10 pieces,1857,2385,SUP0060,0.18,85,Active
+P0280,Sugar 2Kg Economy,Food & Grocery,Sugar & Salt,Kagera,2 kg,3737,4868,SUP0150,0.18,40,Active
+P0281,Instant Coffee 200G Mini,Food & Grocery,Tea & Coffee,Nescafe,200 g,4570,6361,SUP0122,0.18,39,Active
+P0282,Macaroni 500G Jumbo,Food & Grocery,Canned & Packaged,Bakhresa,500 g,888,1275,SUP0075,0.18,98,Active
+P0283,Canned Sweetcorn 340G Economy,Food & Grocery,Canned & Packaged,Tusker,340 g,3610,4909,SUP0004,0.18,29,Active
+P0284,Spaghetti 500G Jumbo,Food & Grocery,Canned & Packaged,Bakhresa,500 g,1304,1677,SUP0147,0.18,28,Active
+P0285,Coca Cola 2L Economy,Food & Grocery,Beverages,Coca Cola,2 L,3257,4334,SUP0089,0.18,64,Active
+P0286,Passion Juice 500Ml Mini Pack,Food & Grocery,Beverages,Azam,500 ml,1866,2467,SUP0026,0.18,47,Discontinued
+P0287,Pawpaw 1 Piece Jumbo,Fresh Produce,Fruits,Local,1 piece,2538,3457,SUP0067,0.0,21,Active
+P0288,Chocolate Bar 50G Economy,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,1352,1863,SUP0149,0.18,99,Active
+P0289,Sugar 2Kg Mini Pack,Food & Grocery,Sugar & Salt,Kagera,2 kg,7438,9864,SUP0150,0.18,34,Active
+P0290,Baby Shampoo 200Ml Mini Pack,Household,Baby Care,Johnson,200 ml,4216,6038,SUP0099,0.18,67,Active
+P0291,Baby Diapers Medium 30S Economy,Household,Baby Care,Pampers,30 pieces,12027,15746,SUP0074,0.18,44,Active
+P0292,Ghee 400G Mini,Food & Grocery,Cooking Oil & Fats,Lato,400 g,4779,6887,SUP0062,0.18,88,Active
+P0293,Chicken Drumsticks 1Kg Mini,Fresh Produce,Meat & Fish,Local Farm,1 kg,4932,6785,SUP0085,0.0,47,Active
+P0294,Bleach 1L Mini,Household,Cleaning Supplies,Jemp,1 L,1211,1714,SUP0065,0.18,75,Active
+P0295,Cooking Oil 1L Mini Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,5113,6415,SUP0100,0.18,62,Active
+P0296,Cooking Oil 1L Mini,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,2564,3334,SUP0100,0.18,29,Active
+P0297,Tea Leaves 250G Family Pack,Food & Grocery,Tea & Coffee,Tatepa,250 g,2368,3173,SUP0143,0.18,71,Active
+P0298,Maize Flour 2Kg Economy,Food & Grocery,Rice & Grains,Azania,2 kg,3735,5068,SUP0017,0.18,99,Active
+P0299,Bananas 1Kg Mini,Fresh Produce,Fruits,Local,1 kg,2336,2953,SUP0150,0.0,84,Active
+P0300,Eraser Family Pack,Stationery,School & Office,Staedtler,1 piece,291,380,SUP0090,0.18,76,Active
+P0301,Exercise Book 200Pg Mini,Stationery,School & Office,Campaign,1 piece,1513,2052,SUP0022,0.18,37,Active
+P0302,Fresh Tomatoes 1Kg Family Pack,Fresh Produce,Vegetables,Local,1 kg,2268,2900,SUP0043,0.0,67,Discontinued
+P0303,Rice 1Kg Jumbo,Food & Grocery,Rice & Grains,Pishori,1 kg,3607,4610,SUP0096,0.18,25,Active
+P0304,Mangoes 1Kg Economy,Fresh Produce,Fruits,Local,1 kg,3132,4508,SUP0043,0.0,59,Active
+P0305,Chocolate Bar 50G Large,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,1759,2425,SUP0149,0.18,85,Active
+P0306,Mineral Water 1.5L Large,Food & Grocery,Beverages,Uhai,1.5 L,1083,1408,SUP0028,0.18,34,Active
+P0307,Green Peppers 500G Mini,Fresh Produce,Vegetables,Local,500 g,3212,4613,SUP0027,0.0,90,Active
+P0308,Onions 1Kg Mini,Fresh Produce,Vegetables,Local,1 kg,889,1123,SUP0150,0.0,32,Active
+P0309,Ginger 100G Economy,Fresh Produce,Vegetables,Local,100 g,1210,1598,SUP0043,0.0,50,Active
+P0310,Pawpaw 1 Piece Mini,Fresh Produce,Fruits,Local,1 piece,3874,5088,SUP0067,0.0,77,Active
+P0311,Frozen Chicken 1Kg Family Pack,Fresh Produce,Meat & Fish,Goldvest,1 kg,9161,11730,SUP0028,0.0,92,Active
+P0312,Pasta 500G Economy,Food & Grocery,Canned & Packaged,Azam,500 g,1136,1491,SUP0024,0.18,48,Active
+P0313,Prawns 500G Economy,Fresh Produce,Meat & Fish,Indian Ocean,500 g,8157,10782,SUP0027,0.0,62,Active
+P0314,Bath Soap 150G Economy,Household,Personal Care,Protex,150 g,1315,1724,SUP0013,0.18,90,Active
+P0315,Sausages 500G Jumbo,Fresh Produce,Meat & Fish,Victoria Foods,500 g,2735,3572,SUP0119,0.0,37,Active
+P0316,Mineral Water 500Ml Family Pack,Food & Grocery,Beverages,Salama,500 ml,614,844,SUP0030,0.18,29,Active
+P0317,Cotton Buds 100S Mini Pack,Household,Personal Care,Johnson,100 pieces,643,878,SUP0055,0.18,71,Active
+P0318,Passion Juice 500Ml Mini,Food & Grocery,Beverages,Azam,500 ml,2483,3373,SUP0026,0.18,89,Active
+P0319,Coca Cola 500Ml Family Pack,Food & Grocery,Beverages,Coca Cola,500 ml,771,1101,SUP0128,0.18,95,Active
+P0320,Vinegar 500Ml Large,Food & Grocery,Spices & Condiments,Azam,500 ml,956,1292,SUP0024,0.18,70,Active
+P0321,Rice 1Kg Mini Pack,Food & Grocery,Rice & Grains,Pishori,1 kg,1708,2464,SUP0096,0.18,98,Active
+P0322,Baby Diapers Large 28S Large,Household,Baby Care,Pampers,28 pieces,12515,16092,SUP0086,0.18,92,Active
+P0323,Croissant Mini Pack,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,1287,1850,SUP0089,0.18,25,Active
+P0324,Deodorant 50Ml Large,Household,Personal Care,Nivea,50 ml,2671,3536,SUP0015,0.18,25,Active
+P0325,Baby Diapers Small 36S Family Pack,Household,Baby Care,Pampers,36 pieces,10602,15198,SUP0091,0.18,25,Active
+P0326,Minced Beef 1Kg Family Pack,Fresh Produce,Meat & Fish,Local Butchery,1 kg,4860,7016,SUP0105,0.0,55,Active
+P0327,Tomato Sauce 250G Jumbo,Food & Grocery,Spices & Condiments,Azam,250 g,1320,1695,SUP0040,0.18,68,Active
+P0328,Bacon 250G Mini,Fresh Produce,Meat & Fish,Victoria Foods,250 g,7212,9557,SUP0024,0.0,48,Active
+P0329,Chocolate Bar 50G Family Pack,Food & Grocery,Snacks & Confectionery,Tanzania,50 g,1219,1641,SUP0147,0.18,97,Active
+P0330,Cakes Chocolate Economy,Food & Grocery,Bread & Bakery,Golden Swan,400 g,2606,3297,SUP0107,0.18,55,Active
+P0331,Mineral Water 1.5L Large,Food & Grocery,Beverages,Uhai,1.5 L,792,1103,SUP0028,0.18,35,Active
+P0332,Dishwashing Liquid 750Ml Family Pack,Household,Cleaning Supplies,Sunlight,750 ml,4714,6346,SUP0097,0.18,81,Active
+P0333,Oranges 1Kg Large,Fresh Produce,Fruits,Local,1 kg,2515,3350,SUP0062,0.0,51,Active
+P0334,Cucumber 1 Piece Jumbo,Fresh Produce,Vegetables,Local,1 piece,616,847,SUP0119,0.0,25,Active
+P0335,Croissant Mini,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,604,866,SUP0089,0.18,86,Discontinued
+P0336,Pineapple 1 Piece Jumbo,Fresh Produce,Fruits,Local,1 piece,3011,4292,SUP0085,0.0,56,Discontinued
+P0337,Azam Cola 500Ml Economy,Food & Grocery,Beverages,Azam,500 ml,902,1212,SUP0114,0.18,81,Active
+P0338,Dishwashing Liquid 500Ml Jumbo,Household,Cleaning Supplies,Sunlight,500 ml,1635,2234,SUP0036,0.18,43,Active
+P0339,Baby Diapers Medium 30S Family Pack,Household,Baby Care,Pampers,30 pieces,7348,10192,SUP0074,0.18,78,Active
+P0340,Cooking Oil 2L Large,Food & Grocery,Cooking Oil & Fats,Golden Fry,2 L,6059,7733,SUP0137,0.18,22,Active
+P0341,Cotton Buds 100S Mini Pack,Household,Personal Care,Johnson,100 pieces,1328,1699,SUP0055,0.18,32,Active
+P0342,Passion Fruit 1Kg Jumbo,Fresh Produce,Fruits,Local,1 kg,1703,2395,SUP0140,0.0,84,Active
+P0343,Fresh Milk 1L Economy,Food & Grocery,Dairy & Eggs,Tanga Fresh,1 L,2699,3860,SUP0031,0.18,89,Active
+P0344,Pen Blue Mini Pack,Stationery,School & Office,Bic,1 piece,408,544,SUP0057,0.18,25,Active
+P0345,Toilet Cleaner 750Ml Large,Household,Cleaning Supplies,Harpic,750 ml,5558,7483,SUP0019,0.18,68,Active
+P0346,A4 Paper Ream 500S Jumbo,Stationery,School & Office,Double A,500 sheets,5627,7184,SUP0078,0.18,81,Active
+P0347,Ghee 400G Family Pack,Food & Grocery,Cooking Oil & Fats,Lato,400 g,8893,12083,SUP0062,0.18,52,Active
+P0348,Geometry Set Mini Pack,Stationery,School & Office,Helix,1 set,6091,8317,SUP0045,0.18,35,Active
+P0349,Lollipops Pack Mini Pack,Food & Grocery,Snacks & Confectionery,Chupa Chups,20 pieces,1216,1715,SUP0032,0.18,72,Active
+P0350,Coca Cola 1.5L Economy,Food & Grocery,Beverages,Coca Cola,1.5 L,2583,3359,SUP0115,0.18,88,Active
+P0351,Popcorn 80G Jumbo,Food & Grocery,Snacks & Confectionery,Azam,80 g,665,921,SUP0085,0.18,46,Active
+P0352,Carrots 1Kg Economy,Fresh Produce,Vegetables,Local,1 kg,1185,1613,SUP0085,0.0,81,Active
+P0353,Canned Tuna 185G Jumbo,Food & Grocery,Canned & Packaged,Star Kist,185 g,3710,5160,SUP0044,0.18,37,Active
+P0354,Frozen Chicken 1Kg Mini,Fresh Produce,Meat & Fish,Goldvest,1 kg,9645,12917,SUP0028,0.0,40,Active
+P0355,Baby Diapers Medium 30S Economy,Household,Baby Care,Pampers,30 pieces,16416,23149,SUP0074,0.18,98,Active
+P0356,School Bag Mini,Stationery,School & Office,Puma,1 piece,11506,16602,SUP0144,0.18,20,Active
+P0357,Croissant Economy,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,1522,2035,SUP0089,0.18,28,Active
+P0358,Wafers 100G Mini,Food & Grocery,Snacks & Confectionery,Loacker,100 g,2476,3453,SUP0072,0.18,71,Active
+P0359,Baby Diapers Medium 30S Family Pack,Household,Baby Care,Huggies,30 pieces,14594,19986,SUP0120,0.18,42,Active
+P0360,Toothpaste 100G Mini,Household,Personal Care,Colgate,100 g,1711,2363,SUP0074,0.18,86,Active
+P0361,Green Grams 500G Jumbo,Food & Grocery,Rice & Grains,Local,500 g,2265,3147,SUP0053,0.18,98,Active
+P0362,Lentils 500G Family Pack,Food & Grocery,Rice & Grains,Local,500 g,1343,1678,SUP0054,0.18,40,Active
+P0363,Curry Powder 100G Economy,Food & Grocery,Spices & Condiments,Sancho,100 g,1188,1578,SUP0044,0.18,95,Active
+P0364,Maize Flour 5Kg Mini Pack,Food & Grocery,Rice & Grains,Azania,5 kg,8500,12187,SUP0028,0.18,90,Active
+P0365,Cabbage 1 Piece Jumbo,Fresh Produce,Vegetables,Local,1 piece,1578,2276,SUP0027,0.0,55,Active
+P0366,Mineral Water 500Ml Economy,Food & Grocery,Beverages,Dasani,500 ml,867,1183,SUP0122,0.18,53,Active
+P0367,Cotton Buds 100S Mini,Household,Personal Care,Johnson,100 pieces,1573,2124,SUP0055,0.18,63,Discontinued
+P0368,Baby Diapers Large 28S Family Pack,Household,Baby Care,Pampers,28 pieces,19417,27429,SUP0086,0.18,93,Active
+P0369,Toothpaste 75Ml Economy,Household,Personal Care,Colgate,75 ml,2429,3410,SUP0130,0.18,63,Discontinued
+P0370,Bath Soap 100G Mini Pack,Household,Personal Care,Geisha,100 g,955,1305,SUP0083,0.18,23,Active
+P0371,Tomato Sauce 500G Mini,Food & Grocery,Spices & Condiments,Azam,500 g,1889,2659,SUP0040,0.18,48,Active
+P0372,Tea Leaves 250G Family Pack,Food & Grocery,Tea & Coffee,Tatepa,250 g,2383,3147,SUP0143,0.18,88,Active
+P0373,Tomato Sauce 250G Large,Food & Grocery,Spices & Condiments,Azam,250 g,933,1240,SUP0040,0.18,63,Active
+P0374,Mirinda 500Ml Economy,Food & Grocery,Beverages,Pepsi,500 ml,662,856,SUP0102,0.18,93,Active
+P0375,Pen Blue 10-Pack Large,Stationery,School & Office,Bic,10 pieces,2971,3832,SUP0060,0.18,50,Active
+P0376,Orange Juice 1L Large,Food & Grocery,Beverages,Pick N Peel,1 L,2845,3698,SUP0004,0.18,99,Active
+P0377,Yoghurt 250Ml Mini,Food & Grocery,Dairy & Eggs,Tanga Fresh,250 ml,2318,3210,SUP0032,0.18,83,Active
+P0378,Baby Shampoo 200Ml Mini,Household,Baby Care,Johnson,200 ml,8083,10703,SUP0099,0.18,60,Active
+P0379,Garlic 100G Family Pack,Fresh Produce,Vegetables,Local,100 g,998,1443,SUP0035,0.0,85,Active
+P0380,Energy Drink 250Ml Jumbo,Food & Grocery,Beverages,Red Bull,250 ml,1687,2286,SUP0025,0.18,74,Active
+P0381,Baby Shampoo 200Ml Mini,Household,Baby Care,Johnson,200 ml,5719,7599,SUP0099,0.18,42,Active
+P0382,Eggs Tray 30 Mini Pack,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,12046,15817,SUP0089,0.18,21,Active
+P0383,Mango Juice 1L Economy,Food & Grocery,Beverages,Pick N Peel,1 L,5000,6575,SUP0040,0.18,98,Active
+P0384,Mineral Water 1.5L Jumbo,Food & Grocery,Beverages,Uhai,1.5 L,679,885,SUP0028,0.18,98,Active
+P0385,Mineral Water 1.5L Economy,Food & Grocery,Beverages,Uhai,1.5 L,863,1151,SUP0028,0.18,67,Active
+P0386,Washing Powder 1Kg Family Pack,Household,Cleaning Supplies,Tbo,1 kg,3209,4377,SUP0086,0.18,93,Active
+P0387,Pasteurized Milk 1L Mini Pack,Food & Grocery,Dairy & Eggs,Lato,1 L,1737,2253,SUP0122,0.18,75,Active
+P0388,Mineral Water 500Ml Large,Food & Grocery,Beverages,Salama,500 ml,652,911,SUP0030,0.18,80,Active
+P0389,Mirinda 500Ml Economy,Food & Grocery,Beverages,Pepsi,500 ml,852,1234,SUP0102,0.18,100,Active
+P0390,Pasta 500G Economy,Food & Grocery,Canned & Packaged,Azam,500 g,1434,1953,SUP0024,0.18,92,Active
+P0391,Pasteurized Milk 1L Mini Pack,Food & Grocery,Dairy & Eggs,Lato,1 L,1430,1849,SUP0122,0.18,52,Active
+P0392,Beef 1Kg Mini,Fresh Produce,Meat & Fish,Local Butchery,1 kg,7840,10324,SUP0140,0.0,66,Active
+P0393,Carrots 1Kg Family Pack,Fresh Produce,Vegetables,Local,1 kg,1568,2089,SUP0085,0.0,64,Active
+P0394,Avocado 1Kg Large,Fresh Produce,Fruits,Local,1 kg,3368,4647,SUP0066,0.0,88,Active
+P0395,Ginger Powder 50G Family Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,808,1092,SUP0033,0.18,77,Active
+P0396,Nuts Mixed 200G Jumbo,Food & Grocery,Snacks & Confectionery,Fresh,200 g,2542,3498,SUP0129,0.18,38,Active
+P0397,Frozen Fish 1Kg Family Pack,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,6523,8952,SUP0035,0.0,71,Active
+P0398,Cooking Oil 1L Mini,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,2484,3218,SUP0100,0.18,60,Active
+P0399,Geometry Set Family Pack,Stationery,School & Office,Helix,1 set,5093,6769,SUP0045,0.18,76,Active
+P0400,Crisps 50G Mini Pack,Food & Grocery,Snacks & Confectionery,Azam,50 g,822,1186,SUP0020,0.18,72,Active
+P0401,Maize Flour 1Kg Large,Food & Grocery,Rice & Grains,Azania,1 kg,2156,2980,SUP0043,0.18,30,Active
+P0402,Washing Powder 500G Mini,Household,Cleaning Supplies,Omo,500 g,1532,2202,SUP0015,0.18,80,Active
+P0403,Wheat Flour 2Kg Economy,Food & Grocery,Rice & Grains,Mrema,2 kg,3539,5128,SUP0041,0.18,33,Active
+P0404,Coca Cola 1.5L Mini,Food & Grocery,Beverages,Coca Cola,1.5 L,2592,3699,SUP0115,0.18,59,Active
+P0405,Ginger Powder 50G Economy,Food & Grocery,Spices & Condiments,Sancho,50 g,1179,1504,SUP0033,0.18,41,Active
+P0406,Exercise Book 200Pg Family Pack,Stationery,School & Office,Campaign,1 piece,2238,2943,SUP0022,0.18,80,Active
+P0407,Baby Shampoo 200Ml Family Pack,Household,Baby Care,Johnson,200 ml,6034,7705,SUP0099,0.18,89,Active
+P0408,Mangoes 1Kg Economy,Fresh Produce,Fruits,Local,1 kg,3470,4778,SUP0043,0.0,92,Active
+P0409,Frozen Fish 1Kg Mini Pack,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,7490,10724,SUP0035,0.0,81,Active
+P0410,Margarine 500G Economy,Food & Grocery,Cooking Oil & Fats,Blue Band,500 g,2710,3610,SUP0128,0.18,39,Active
+P0411,Rice 5Kg Premium Jumbo,Food & Grocery,Rice & Grains,Pishori,5 kg,14134,20064,SUP0141,0.18,64,Active
+P0412,Baby Formula 900G Mini,Household,Baby Care,Lactogen,900 g,24364,32852,SUP0083,0.18,81,Active
+P0413,Floor Cleaner 1L Family Pack,Household,Cleaning Supplies,Mr Muscle,1 L,4233,5965,SUP0009,0.18,90,Active
+P0414,Dishwashing Liquid 500Ml Jumbo,Household,Cleaning Supplies,Sunlight,500 ml,2647,3441,SUP0036,0.18,69,Active
+P0415,Energy Drink 250Ml Family Pack,Food & Grocery,Beverages,Red Bull,250 ml,1508,2073,SUP0025,0.18,86,Active
+P0416,Grapes 500G Mini Pack,Fresh Produce,Fruits,Imported,500 g,6681,8731,SUP0051,0.0,88,Active
+P0417,Dishwashing Liquid 500Ml Large,Household,Cleaning Supplies,Sunlight,500 ml,4078,5246,SUP0036,0.18,57,Active
+P0418,Bath Soap 125G Jumbo,Household,Personal Care,Dettol,125 g,1347,1872,SUP0029,0.18,82,Active
+P0419,Maize Flour 2Kg Large,Food & Grocery,Rice & Grains,Azania,2 kg,1421,1928,SUP0017,0.18,43,Discontinued
+P0420,Ginger Powder 50G Family Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,563,753,SUP0033,0.18,21,Active
+P0421,Coca Cola 500Ml Mini,Food & Grocery,Beverages,Coca Cola,500 ml,879,1158,SUP0128,0.18,59,Active
+P0422,Tissue Paper 4-Roll Family Pack,Household,Personal Care,Rosy,4 rolls,3013,4243,SUP0014,0.18,62,Active
+P0423,Croissant Mini,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,725,963,SUP0089,0.18,89,Active
+P0424,Mineral Water 500Ml Family Pack,Food & Grocery,Beverages,Dasani,500 ml,790,1118,SUP0122,0.18,35,Discontinued
+P0425,Colored Pencils 12S Large,Stationery,School & Office,Faber Castell,12 pieces,3846,5557,SUP0060,0.18,51,Active
+P0426,Green Grams 500G Large,Food & Grocery,Rice & Grains,Local,500 g,2132,2993,SUP0053,0.18,86,Active
+P0427,Mango Juice 1L Economy,Food & Grocery,Beverages,Pick N Peel,1 L,3951,5698,SUP0040,0.18,61,Active
+P0428,Sugar 2Kg Mini Pack,Food & Grocery,Sugar & Salt,Kagera,2 kg,7754,10500,SUP0150,0.18,52,Active
+P0429,Canned Beans 400G Large,Food & Grocery,Canned & Packaged,Tusker,400 g,2024,2551,SUP0031,0.18,47,Discontinued
+P0430,Tea Bags 100S Mini Pack,Food & Grocery,Tea & Coffee,Tatepa,100 bags,4039,5060,SUP0024,0.18,55,Active
+P0431,Washing Powder 500G Large,Household,Cleaning Supplies,Omo,500 g,1222,1537,SUP0015,0.18,80,Active
+P0432,Coca Cola 1.5L Family Pack,Food & Grocery,Beverages,Coca Cola,1.5 L,2896,3764,SUP0115,0.18,83,Active
+P0433,Pawpaw 1 Piece Family Pack,Fresh Produce,Fruits,Local,1 piece,3970,5754,SUP0067,0.0,100,Active
+P0434,Crisps 50G Mini Pack,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,589,799,SUP0025,0.18,33,Active
+P0435,Tea Leaves 500G Family Pack,Food & Grocery,Tea & Coffee,Tatepa,500 g,8278,11653,SUP0064,0.18,64,Active
+P0436,Toothpaste 100G Mini Pack,Household,Personal Care,Colgate,100 g,1683,2335,SUP0074,0.18,65,Active
+P0437,Coffee 100G Mini,Food & Grocery,Tea & Coffee,Africafe,100 g,2457,3286,SUP0115,0.18,57,Active
+P0438,Razor Blades 5-Pack Large,Household,Personal Care,Gillette,5 pieces,4737,6436,SUP0008,0.18,61,Active
+P0439,Curry Powder 100G Jumbo,Food & Grocery,Spices & Condiments,Sancho,100 g,2159,2938,SUP0044,0.18,28,Active
+P0440,Toothbrush Family Pack,Household,Personal Care,Colgate,1 piece,2036,2765,SUP0084,0.18,78,Active
+P0441,Frozen Fish 1Kg Jumbo,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,6153,7919,SUP0035,0.0,22,Active
+P0442,Popcorn 80G Jumbo,Food & Grocery,Snacks & Confectionery,Azam,80 g,625,871,SUP0085,0.18,88,Active
+P0443,Mineral Water 500Ml Jumbo,Food & Grocery,Beverages,Uhai,500 ml,620,869,SUP0147,0.18,39,Active
+P0444,Macaroni 500G Economy,Food & Grocery,Canned & Packaged,Bakhresa,500 g,2251,2863,SUP0075,0.18,86,Active
+P0445,Sugar 1Kg Large,Food & Grocery,Sugar & Salt,Kagera,1 kg,1694,2128,SUP0137,0.18,33,Active
+P0446,Pasteurized Milk 1L Mini,Food & Grocery,Dairy & Eggs,Lato,1 L,2604,3690,SUP0122,0.18,82,Active
+P0447,A4 Paper Ream 500S Jumbo,Stationery,School & Office,Bic,500 sheets,6822,9027,SUP0094,0.18,97,Active
+P0448,Maize Flour 5Kg Large,Food & Grocery,Rice & Grains,Azania,5 kg,8108,11640,SUP0028,0.18,30,Active
+P0449,Frozen Fish 1Kg Mini,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,5997,8387,SUP0035,0.0,73,Active
+P0450,Geometry Set Mini,Stationery,School & Office,Helix,1 set,6277,8179,SUP0045,0.18,25,Active
+P0451,Canned Sweetcorn 340G Mini,Food & Grocery,Canned & Packaged,Tusker,340 g,4107,5922,SUP0004,0.18,32,Active
+P0452,Tea Leaves 500G Jumbo,Food & Grocery,Tea & Coffee,Tatepa,500 g,4524,5829,SUP0064,0.18,51,Active
+P0453,Mirinda 500Ml Jumbo,Food & Grocery,Beverages,Pepsi,500 ml,1107,1475,SUP0102,0.18,33,Active
+P0454,Garlic 100G Family Pack,Fresh Produce,Vegetables,Local,100 g,1221,1697,SUP0035,0.0,74,Active
+P0455,Sprite 500Ml Large,Food & Grocery,Beverages,Coca Cola,500 ml,882,1191,SUP0128,0.18,40,Active
+P0456,Pineapple 1 Piece Economy,Fresh Produce,Fruits,Local,1 piece,3929,5620,SUP0085,0.0,90,Discontinued
+P0457,Peanut Butter 400G Family Pack,Food & Grocery,Canned & Packaged,Freska,400 g,3863,5317,SUP0004,0.18,61,Active
+P0458,Spinach 1 Bunch Jumbo,Fresh Produce,Vegetables,Local,1 bunch,392,550,SUP0028,0.0,52,Active
+P0459,Toothbrush Economy,Household,Personal Care,Colgate,1 piece,2285,2856,SUP0084,0.18,24,Discontinued
+P0460,Mangoes 1Kg Mini,Fresh Produce,Fruits,Local,1 kg,3062,4435,SUP0043,0.0,58,Active
+P0461,Energy Drink 250Ml Large,Food & Grocery,Beverages,Red Bull,250 ml,4346,5451,SUP0025,0.18,55,Active
+P0462,Baby Diapers Medium 30S Jumbo,Household,Baby Care,Pampers,30 pieces,13257,18086,SUP0074,0.18,32,Active
+P0463,Crisps 50G Large,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,570,754,SUP0025,0.18,94,Active
+P0464,Instant Coffee 200G Family Pack,Food & Grocery,Tea & Coffee,Nescafe,200 g,2927,3892,SUP0122,0.18,47,Active
+P0465,Peanut Butter 400G Economy,Food & Grocery,Canned & Packaged,Freska,400 g,2622,3710,SUP0004,0.18,93,Active
+P0466,Fresh Milk 500Ml Jumbo,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1469,1847,SUP0102,0.18,93,Active
+P0467,Salt 500G Family Pack,Food & Grocery,Sugar & Salt,Mabibo,500 g,350,494,SUP0064,0.18,73,Discontinued
+P0468,Eggs Tray 30 Large,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,15292,21713,SUP0089,0.18,21,Active
+P0469,Beef 1Kg Economy,Fresh Produce,Meat & Fish,Local Butchery,1 kg,3878,5254,SUP0140,0.0,60,Active
+P0470,Coca Cola 500Ml Family Pack,Food & Grocery,Beverages,Coca Cola,500 ml,888,1149,SUP0128,0.18,26,Active
+P0471,Washing Powder 2Kg Economy,Household,Cleaning Supplies,Omo,2 kg,13866,18927,SUP0065,0.18,31,Active
+P0472,Vinegar 500Ml Economy,Food & Grocery,Spices & Condiments,Azam,500 ml,576,758,SUP0024,0.18,80,Active
+P0473,Sugar 500G Jumbo,Food & Grocery,Sugar & Salt,Kagera,500 g,1329,1683,SUP0115,0.18,84,Active
+P0474,A4 Paper Ream 500S Large,Stationery,School & Office,Double A,500 sheets,14301,19251,SUP0078,0.18,45,Active
+P0475,Minced Beef 1Kg Jumbo,Fresh Produce,Meat & Fish,Local Butchery,1 kg,5894,8093,SUP0105,0.0,87,Active
+P0476,Cooking Oil 1L Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,5568,7320,SUP0100,0.18,93,Active
+P0477,Exercise Book 48Pg Economy,Stationery,School & Office,Campaign,1 piece,571,753,SUP0090,0.18,61,Active
+P0478,Bacon 250G Mini,Fresh Produce,Meat & Fish,Victoria Foods,250 g,9359,12015,SUP0024,0.0,64,Active
+P0479,Toothpaste 75Ml Jumbo,Household,Personal Care,Colgate,75 ml,1298,1634,SUP0130,0.18,49,Active
+P0480,Chewing Gum Large,Food & Grocery,Snacks & Confectionery,Wrigley,pack,788,1119,SUP0030,0.18,34,Active
+P0481,Tea Leaves 250G Jumbo,Food & Grocery,Tea & Coffee,Chai Bora,250 g,3491,4970,SUP0044,0.18,56,Active
+P0482,Sharpener Mini,Stationery,School & Office,Helix,1 piece,291,391,SUP0113,0.18,62,Active
+P0483,Baby Food 200G Large,Household,Baby Care,Cerelac,200 g,3504,4746,SUP0055,0.18,53,Active
+P0484,Chicken Whole 1Kg Mini Pack,Fresh Produce,Meat & Fish,Local Farm,1 kg,11284,15673,SUP0066,0.0,22,Active
+P0485,Exercise Book 200Pg Jumbo,Stationery,School & Office,Campaign,1 piece,706,906,SUP0022,0.18,56,Active
+P0486,A4 Paper Ream 500S Jumbo,Stationery,School & Office,Double A,500 sheets,7893,10600,SUP0078,0.18,21,Active
+P0487,Exercise Book 200Pg Family Pack,Stationery,School & Office,Campaign,1 piece,1868,2676,SUP0022,0.18,66,Active
+P0488,Maize Flour 2Kg Family Pack,Food & Grocery,Rice & Grains,Azania,2 kg,4455,6147,SUP0017,0.18,49,Discontinued
+P0489,Baby Diapers Medium 30S Mini Pack,Household,Baby Care,Pampers,30 pieces,6349,8336,SUP0074,0.18,96,Active
+P0490,Mineral Water 1.5L Large,Food & Grocery,Beverages,Uhai,1.5 L,950,1274,SUP0028,0.18,22,Active
+P0491,Baby Formula 400G Family Pack,Household,Baby Care,Lactogen,400 g,8900,11825,SUP0130,0.18,40,Active
+P0492,Eraser Family Pack,Stationery,School & Office,Staedtler,1 piece,213,279,SUP0090,0.18,84,Active
+P0493,Iodized Salt 1Kg Mini Pack,Food & Grocery,Sugar & Salt,Mabibo,1 kg,625,829,SUP0121,0.18,23,Discontinued
+P0494,Garlic Powder 50G Large,Food & Grocery,Spices & Condiments,Sancho,50 g,582,831,SUP0098,0.18,37,Active
+P0495,Nuts Mixed 200G Jumbo,Food & Grocery,Snacks & Confectionery,Fresh,200 g,5306,7282,SUP0129,0.18,100,Active
+P0496,Dishwashing Liquid 750Ml Large,Household,Cleaning Supplies,Sunlight,750 ml,4054,5413,SUP0097,0.18,59,Active
+P0497,Honey 500G Economy,Food & Grocery,Canned & Packaged,Tanzania Honey,500 g,7197,9293,SUP0067,0.18,37,Active
+P0498,Eraser Large,Stationery,School & Office,Staedtler,1 piece,371,486,SUP0090,0.18,87,Active
+P0499,Floor Cleaner 1L Large,Household,Cleaning Supplies,Mr Muscle,1 L,4503,6137,SUP0009,0.18,40,Active
+P0500,Carrots 1Kg Jumbo,Fresh Produce,Vegetables,Local,1 kg,2967,3779,SUP0085,0.0,60,Active
+P0501,Croissant Mini Pack,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,438,575,SUP0089,0.18,72,Discontinued
+P0502,Canned Sweetcorn 340G Economy,Food & Grocery,Canned & Packaged,Tusker,340 g,3468,4904,SUP0004,0.18,55,Active
+P0503,Mineral Water 500Ml Mini,Food & Grocery,Beverages,Uhai,500 ml,283,355,SUP0147,0.18,98,Active
+P0504,Avocado 1Kg Jumbo,Fresh Produce,Fruits,Local,1 kg,3499,4791,SUP0066,0.0,49,Active
+P0505,Crisps 50G Mini,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,1234,1660,SUP0025,0.18,84,Active
+P0506,Shampoo 340Ml Mini Pack,Household,Personal Care,Pantene,340 ml,9475,12192,SUP0130,0.18,69,Active
+P0507,Cakes Chocolate Large,Food & Grocery,Bread & Bakery,Golden Swan,400 g,2751,3456,SUP0107,0.18,21,Discontinued
+P0508,Dishwashing Liquid 500Ml Large,Household,Cleaning Supplies,Sunlight,500 ml,3696,5350,SUP0036,0.18,46,Active
+P0509,Toothpaste 100G Jumbo,Household,Personal Care,Colgate,100 g,2634,3463,SUP0074,0.18,78,Active
+P0510,Toilet Cleaner 750Ml Economy,Household,Cleaning Supplies,Harpic,750 ml,4849,6650,SUP0019,0.18,68,Active
+P0511,Washing Powder 2Kg Jumbo,Household,Cleaning Supplies,Omo,2 kg,16245,22164,SUP0065,0.18,88,Active
+P0512,School Bag Mini,Stationery,School & Office,Puma,1 piece,19888,26656,SUP0144,0.18,25,Active
+P0513,Tea Leaves 250G Jumbo,Food & Grocery,Tea & Coffee,Chai Bora,250 g,2413,3491,SUP0044,0.18,25,Active
+P0514,Baby Diapers Small 36S Mini Pack,Household,Baby Care,Pampers,36 pieces,19046,24530,SUP0091,0.18,76,Active
+P0515,Canned Sweetcorn 340G Family Pack,Food & Grocery,Canned & Packaged,Tusker,340 g,2554,3408,SUP0004,0.18,98,Active
+P0516,Ruler 30Cm Jumbo,Stationery,School & Office,Helix,1 piece,922,1237,SUP0138,0.18,77,Active
+P0517,Tissue Paper 10-Pack Mini,Household,Personal Care,Rosy,10 pieces,2656,3630,SUP0142,0.18,89,Active
+P0518,Dishwashing Liquid 500Ml Family Pack,Household,Cleaning Supplies,Sunlight,500 ml,2694,3463,SUP0036,0.18,95,Active
+P0519,Mineral Water 5L Economy,Food & Grocery,Beverages,Uhai,5 L,1417,1863,SUP0035,0.18,40,Active
+P0520,Bread 600G Mini,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1055,1413,SUP0143,0.18,66,Active
+P0521,Geometry Set Economy,Stationery,School & Office,Helix,1 set,5752,8311,SUP0045,0.18,98,Discontinued
+P0522,Lollipops Pack Jumbo,Food & Grocery,Snacks & Confectionery,Chupa Chups,20 pieces,1611,2261,SUP0032,0.18,62,Active
+P0523,Frozen Chicken 1Kg Large,Fresh Produce,Meat & Fish,Goldvest,1 kg,4420,5652,SUP0028,0.0,26,Active
+P0524,Canned Sardines 155G Mini Pack,Food & Grocery,Canned & Packaged,Rage,155 g,2409,3226,SUP0121,0.18,100,Active
+P0525,Bread Brown 600G Large,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,837,1174,SUP0033,0.18,21,Active
+P0526,Tissue Paper 4-Roll Jumbo,Household,Personal Care,Rosy,4 rolls,4313,5915,SUP0014,0.18,83,Active
+P0527,Apples 1Kg Mini Pack,Fresh Produce,Fruits,Imported,1 kg,4201,5595,SUP0026,0.0,30,Active
+P0528,Rice 2Kg Large,Food & Grocery,Rice & Grains,Pishori,2 kg,7218,9423,SUP0121,0.18,100,Active
+P0529,Mango Juice 1L Mini,Food & Grocery,Beverages,Pick N Peel,1 L,2833,3572,SUP0040,0.18,64,Active
+P0530,Green Grams 500G Mini Pack,Food & Grocery,Rice & Grains,Local,500 g,2447,3353,SUP0053,0.18,62,Discontinued
+P0531,Sugar 500G Mini,Food & Grocery,Sugar & Salt,Kagera,500 g,1361,1749,SUP0115,0.18,56,Active
+P0532,Sharpener Mini Pack,Stationery,School & Office,Helix,1 piece,423,595,SUP0113,0.18,42,Discontinued
+P0533,Ginger 100G Family Pack,Fresh Produce,Vegetables,Local,100 g,1191,1510,SUP0043,0.0,58,Active
+P0534,Nuts Mixed 200G Mini,Food & Grocery,Snacks & Confectionery,Fresh,200 g,4477,6351,SUP0129,0.18,28,Active
+P0535,Buns 6-Pack Mini,Food & Grocery,Bread & Bakery,Daily Bread,6 pieces,1847,2410,SUP0115,0.18,87,Active
+P0536,Mango Juice 1L Mini Pack,Food & Grocery,Beverages,Pick N Peel,1 L,2966,3742,SUP0040,0.18,93,Active
+P0537,Beef 1Kg Jumbo,Fresh Produce,Meat & Fish,Local Butchery,1 kg,13219,17802,SUP0140,0.0,97,Discontinued
+P0538,School Bag Family Pack,Stationery,School & Office,Puma,1 piece,17708,25137,SUP0144,0.18,53,Active
+P0539,Chicken Whole 1Kg Family Pack,Fresh Produce,Meat & Fish,Local Farm,1 kg,10729,14729,SUP0066,0.0,83,Active
+P0540,Beef 1Kg Economy,Fresh Produce,Meat & Fish,Local Butchery,1 kg,8267,10631,SUP0140,0.0,98,Active
+P0541,Vinegar 500Ml Large,Food & Grocery,Spices & Condiments,Azam,500 ml,401,503,SUP0024,0.18,100,Active
+P0542,Mango Juice 1L Jumbo,Food & Grocery,Beverages,Pick N Peel,1 L,7286,9710,SUP0040,0.18,62,Active
+P0543,Frozen Fish 1Kg Large,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,2977,3841,SUP0035,0.0,56,Active
+P0544,Cooking Oil 2L Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,2 L,5395,7337,SUP0137,0.18,20,Active
+P0545,Biscuits Chocolate 150G Family Pack,Food & Grocery,Snacks & Confectionery,Azam,150 g,1342,1830,SUP0053,0.18,23,Active
+P0546,Mineral Water 500Ml Family Pack,Food & Grocery,Beverages,Dasani,500 ml,801,1148,SUP0122,0.18,81,Active
+P0547,Lentils 500G Mini Pack,Food & Grocery,Rice & Grains,Local,500 g,1100,1409,SUP0054,0.18,78,Active
+P0548,Baby Food 200G Family Pack,Household,Baby Care,Cerelac,200 g,5192,7335,SUP0055,0.18,27,Active
+P0549,Canned Beans 400G Jumbo,Food & Grocery,Canned & Packaged,Tusker,400 g,3087,4053,SUP0031,0.18,88,Active
+P0550,Garlic 100G Mini Pack,Fresh Produce,Vegetables,Local,100 g,806,1155,SUP0035,0.0,65,Active
+P0551,Coca Cola 500Ml Family Pack,Food & Grocery,Beverages,Coca Cola,500 ml,1248,1644,SUP0128,0.18,68,Active
+P0552,Sprite 500Ml Jumbo,Food & Grocery,Beverages,Coca Cola,500 ml,938,1207,SUP0128,0.18,34,Active
+P0553,Canned Tuna 185G Mini Pack,Food & Grocery,Canned & Packaged,Star Kist,185 g,6521,9077,SUP0044,0.18,54,Active
+P0554,Tissue Paper 4-Roll Large,Household,Personal Care,Rosy,4 rolls,2665,3773,SUP0014,0.18,58,Active
+P0555,Canned Sweetcorn 340G Large,Food & Grocery,Canned & Packaged,Tusker,340 g,1432,2014,SUP0004,0.18,45,Active
+P0556,Toothpaste 75Ml Jumbo,Household,Personal Care,Colgate,75 ml,971,1307,SUP0130,0.18,84,Active
+P0557,Biscuits Ginger 200G Economy,Food & Grocery,Snacks & Confectionery,Mcvities,200 g,2951,3997,SUP0002,0.18,61,Active
+P0558,Pasteurized Milk 1L Jumbo,Food & Grocery,Dairy & Eggs,Lato,1 L,2908,3712,SUP0122,0.18,24,Active
+P0559,Colored Pencils 12S Jumbo,Stationery,School & Office,Faber Castell,12 pieces,2405,3155,SUP0060,0.18,25,Active
+P0560,Mangoes 1Kg Mini,Fresh Produce,Fruits,Local,1 kg,2398,3423,SUP0043,0.0,33,Active
+P0561,Frozen Chicken 1Kg Mini Pack,Fresh Produce,Meat & Fish,Goldvest,1 kg,5761,7866,SUP0028,0.0,59,Active
+P0562,Mango Juice 1L Family Pack,Food & Grocery,Beverages,Pick N Peel,1 L,2919,3816,SUP0040,0.18,88,Active
+P0563,Toothpaste 100G Mini Pack,Household,Personal Care,Colgate,100 g,1442,1845,SUP0074,0.18,55,Active
+P0564,Chicken Whole 1Kg Jumbo,Fresh Produce,Meat & Fish,Local Farm,1 kg,7213,9314,SUP0066,0.0,64,Active
+P0565,Soya Sauce 500Ml Large,Food & Grocery,Spices & Condiments,Azam,500 ml,3312,4672,SUP0123,0.18,93,Active
+P0566,Cooking Oil 1L Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,4748,6256,SUP0100,0.18,76,Active
+P0567,Beans 1Kg Economy,Food & Grocery,Rice & Grains,Local,1 kg,4696,5917,SUP0117,0.18,69,Active
+P0568,Toilet Cleaner 750Ml Economy,Household,Cleaning Supplies,Harpic,750 ml,2239,3065,SUP0019,0.18,95,Active
+P0569,Ruler 30Cm Mini Pack,Stationery,School & Office,Helix,1 piece,580,766,SUP0138,0.18,62,Active
+P0570,Colored Pencils 12S Mini Pack,Stationery,School & Office,Faber Castell,12 pieces,6120,7746,SUP0060,0.18,79,Active
+P0571,Fresh Milk 1L Mini Pack,Food & Grocery,Dairy & Eggs,Tanga Fresh,1 L,2179,2922,SUP0031,0.18,79,Active
+P0572,Energy Drink 250Ml Large,Food & Grocery,Beverages,Azam Power,250 ml,2780,3818,SUP0010,0.18,66,Active
+P0573,A4 Paper Ream 500S Mini Pack,Stationery,School & Office,Bic,500 sheets,7683,10926,SUP0094,0.18,61,Active
+P0574,Beans 1Kg Mini,Food & Grocery,Rice & Grains,Local,1 kg,3071,4054,SUP0117,0.18,79,Active
+P0575,Ginger Powder 50G Family Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,1152,1469,SUP0033,0.18,33,Active
+P0576,Colored Pencils 12S Mini,Stationery,School & Office,Faber Castell,12 pieces,3531,4872,SUP0060,0.18,58,Active
+P0577,Washing Powder 1Kg Jumbo,Household,Cleaning Supplies,Tbo,1 kg,3056,4199,SUP0086,0.18,90,Active
+P0578,Body Lotion 400Ml Economy,Household,Personal Care,Nivea,400 ml,3129,4041,SUP0091,0.18,95,Active
+P0579,Air Freshener 300Ml Jumbo,Household,Cleaning Supplies,Air Wick,300 ml,5912,8033,SUP0145,0.18,50,Active
+P0580,Exercise Book 48Pg Mini,Stationery,School & Office,Campaign,1 piece,809,1126,SUP0090,0.18,82,Active
+P0581,Mangoes 1Kg Economy,Fresh Produce,Fruits,Local,1 kg,2370,3008,SUP0043,0.0,76,Active
+P0582,Bar Soap 1Kg Mini,Household,Cleaning Supplies,Rosa,1 kg,3608,5004,SUP0009,0.18,96,Active
+P0583,Nuts Mixed 200G Family Pack,Food & Grocery,Snacks & Confectionery,Fresh,200 g,3394,4690,SUP0129,0.18,31,Active
+P0584,Cakes Chocolate Jumbo,Food & Grocery,Bread & Bakery,Golden Swan,400 g,6460,8896,SUP0107,0.18,20,Active
+P0585,Exercise Book 200Pg Large,Stationery,School & Office,Campaign,1 piece,1474,1928,SUP0022,0.18,98,Active
+P0586,Mineral Water 500Ml Large,Food & Grocery,Beverages,Salama,500 ml,584,766,SUP0030,0.18,92,Active
+P0587,Pen Blue Family Pack,Stationery,School & Office,Bic,1 piece,668,960,SUP0057,0.18,64,Discontinued
+P0588,Bananas 1Kg Mini,Fresh Produce,Fruits,Local,1 kg,2134,2885,SUP0150,0.0,36,Active
+P0589,Iodized Salt 1Kg Family Pack,Food & Grocery,Sugar & Salt,Mabibo,1 kg,1307,1886,SUP0121,0.18,20,Active
+P0590,Crisps 50G Mini,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,1444,2055,SUP0025,0.18,50,Active
+P0591,Oranges 1Kg Economy,Fresh Produce,Fruits,Local,1 kg,2458,3422,SUP0062,0.0,71,Active
+P0592,Fresh Tomatoes 1Kg Large,Fresh Produce,Vegetables,Local,1 kg,1746,2348,SUP0043,0.0,44,Active
+P0593,Crisps 50G Economy,Food & Grocery,Snacks & Confectionery,Azam,50 g,435,630,SUP0020,0.18,36,Active
+P0594,Cooking Oil 1L Mini Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,1 L,1750,2439,SUP0100,0.18,82,Active
+P0595,Buns 6-Pack Mini,Food & Grocery,Bread & Bakery,Daily Bread,6 pieces,845,1192,SUP0115,0.18,78,Active
+P0596,A4 Paper Ream 500S Jumbo,Stationery,School & Office,Double A,500 sheets,16498,22678,SUP0078,0.18,78,Active
+P0597,Potatoes 1Kg Economy,Fresh Produce,Vegetables,Local,1 kg,1291,1672,SUP0067,0.0,74,Active
+P0598,Garlic 100G Economy,Fresh Produce,Vegetables,Local,100 g,1430,1855,SUP0035,0.0,84,Active
+P0599,Fresh Tomatoes 1Kg Jumbo,Fresh Produce,Vegetables,Local,1 kg,1227,1773,SUP0043,0.0,92,Active
+P0600,Wafers 100G Mini,Food & Grocery,Snacks & Confectionery,Loacker,100 g,2400,3461,SUP0072,0.18,30,Active
+P0601,Baby Wipes 80S Family Pack,Household,Baby Care,Pampers,80 pieces,4384,5548,SUP0127,0.18,98,Active
+P0602,Shampoo 340Ml Mini Pack,Household,Personal Care,Pantene,340 ml,10363,14944,SUP0130,0.18,29,Active
+P0603,Baby Shampoo 200Ml Jumbo,Household,Baby Care,Johnson,200 ml,4419,5570,SUP0099,0.18,63,Active
+P0604,Rice 1Kg Economy,Food & Grocery,Rice & Grains,Pishori,1 kg,2351,3364,SUP0096,0.18,93,Active
+P0605,Detergent 1L Family Pack,Household,Cleaning Supplies,Jemp,1 L,4077,5747,SUP0077,0.18,57,Active
+P0606,Sharpener Jumbo,Stationery,School & Office,Helix,1 piece,493,687,SUP0113,0.18,92,Active
+P0607,Beef 1Kg Economy,Fresh Produce,Meat & Fish,Local Butchery,1 kg,9124,12450,SUP0140,0.0,57,Active
+P0608,Chicken Whole 1Kg Mini,Fresh Produce,Meat & Fish,Local Farm,1 kg,5279,6685,SUP0066,0.0,84,Active
+P0609,Garlic Powder 50G Family Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,559,730,SUP0098,0.18,52,Active
+P0610,Butter 250G Jumbo,Food & Grocery,Dairy & Eggs,Lato,250 g,2577,3526,SUP0122,0.18,39,Active
+P0611,Wafers 100G Large,Food & Grocery,Snacks & Confectionery,Loacker,100 g,1562,2171,SUP0072,0.18,82,Active
+P0612,Baby Formula 400G Mini,Household,Baby Care,Lactogen,400 g,9023,11431,SUP0130,0.18,38,Active
+P0613,Coca Cola 1.5L Economy,Food & Grocery,Beverages,Coca Cola,1.5 L,2849,3796,SUP0115,0.18,69,Active
+P0614,Toothpaste 100G Mini Pack,Household,Personal Care,Colgate,100 g,3106,4013,SUP0074,0.18,64,Active
+P0615,Tomato Sauce 250G Mini,Food & Grocery,Spices & Condiments,Azam,250 g,580,778,SUP0040,0.18,80,Active
+P0616,Baby Formula 900G Large,Household,Baby Care,Lactogen,900 g,17015,23669,SUP0083,0.18,80,Active
+P0617,Baby Formula 400G Economy,Household,Baby Care,Lactogen,400 g,4606,6611,SUP0130,0.18,77,Active
+P0618,Pasta 500G Jumbo,Food & Grocery,Canned & Packaged,Azam,500 g,2301,2895,SUP0024,0.18,88,Active
+P0619,Floor Cleaner 1L Jumbo,Household,Cleaning Supplies,Mr Muscle,1 L,5695,8096,SUP0009,0.18,62,Active
+P0620,Pasteurized Milk 1L Family Pack,Food & Grocery,Dairy & Eggs,Lato,1 L,2844,3777,SUP0122,0.18,50,Active
+P0621,Apples 1Kg Large,Fresh Produce,Fruits,Imported,1 kg,4431,6139,SUP0026,0.0,43,Active
+P0622,Rice 1Kg Mini Pack,Food & Grocery,Rice & Grains,Pishori,1 kg,1020,1288,SUP0096,0.18,72,Active
+P0623,Yoghurt 500Ml Mini Pack,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,2557,3308,SUP0016,0.18,56,Active
+P0624,Green Grams 500G Mini,Food & Grocery,Rice & Grains,Local,500 g,2558,3226,SUP0053,0.18,96,Active
+P0625,Azam Cola 500Ml Jumbo,Food & Grocery,Beverages,Azam,500 ml,932,1296,SUP0114,0.18,35,Active
+P0626,Watermelon 1 Piece Large,Fresh Produce,Fruits,Local,1 piece,3635,5099,SUP0132,0.0,92,Active
+P0627,Mineral Water 1.5L Mini,Food & Grocery,Beverages,Uhai,1.5 L,1173,1525,SUP0028,0.18,79,Active
+P0628,Cooking Oil 500Ml Mini Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,500 ml,2156,3124,SUP0141,0.18,74,Active
+P0629,Exercise Book 96Pg Family Pack,Stationery,School & Office,Campaign,1 piece,735,1033,SUP0095,0.18,55,Active
+P0630,Nuts Mixed 200G Economy,Food & Grocery,Snacks & Confectionery,Fresh,200 g,2731,3446,SUP0129,0.18,53,Active
+P0631,Cooking Oil 2L Economy,Food & Grocery,Cooking Oil & Fats,Golden Fry,2 L,11178,14421,SUP0137,0.18,70,Active
+P0632,Razor Blades 5-Pack Mini,Household,Personal Care,Gillette,5 pieces,2511,3524,SUP0008,0.18,47,Active
+P0633,Yoghurt 250Ml Economy,Food & Grocery,Dairy & Eggs,Tanga Fresh,250 ml,1939,2463,SUP0032,0.18,29,Active
+P0634,Coffee 100G Economy,Food & Grocery,Tea & Coffee,Africafe,100 g,1056,1425,SUP0115,0.18,20,Discontinued
+P0635,Exercise Book 96Pg Economy,Stationery,School & Office,Campaign,1 piece,746,1036,SUP0095,0.18,70,Active
+P0636,Baby Diapers Large 28S Mini Pack,Household,Baby Care,Pampers,28 pieces,20441,27557,SUP0086,0.18,75,Active
+P0637,Cooking Oil 2L Jumbo,Food & Grocery,Cooking Oil & Fats,Golden Fry,2 L,4761,6317,SUP0137,0.18,81,Active
+P0638,Baby Food 200G Family Pack,Household,Baby Care,Cerelac,200 g,4350,5700,SUP0055,0.18,27,Active
+P0639,Sausages 500G Mini,Fresh Produce,Meat & Fish,Victoria Foods,500 g,4601,6536,SUP0119,0.0,63,Active
+P0640,Bath Soap 100G Family Pack,Household,Personal Care,Geisha,100 g,1180,1516,SUP0083,0.18,25,Discontinued
+P0641,Exercise Book 200Pg Large,Stationery,School & Office,Campaign,1 piece,1185,1573,SUP0022,0.18,33,Active
+P0642,Crisps 50G Economy,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,505,695,SUP0025,0.18,44,Active
+P0643,Mineral Water 500Ml Mini,Food & Grocery,Beverages,Dasani,500 ml,723,989,SUP0122,0.18,82,Active
+P0644,Baby Shampoo 200Ml Mini Pack,Household,Baby Care,Johnson,200 ml,4386,5950,SUP0099,0.18,77,Discontinued
+P0645,Maize Flour 2Kg Mini,Food & Grocery,Rice & Grains,Azania,2 kg,2496,3288,SUP0017,0.18,25,Active
+P0646,Passion Juice 500Ml Mini Pack,Food & Grocery,Beverages,Azam,500 ml,2808,3767,SUP0026,0.18,88,Active
+P0647,Ginger 100G Large,Fresh Produce,Vegetables,Local,100 g,1185,1489,SUP0043,0.0,38,Active
+P0648,Maize Flour 2Kg Economy,Food & Grocery,Rice & Grains,Azania,2 kg,4603,6323,SUP0017,0.18,51,Active
+P0649,Bread Brown 600G Mini,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1256,1582,SUP0033,0.18,59,Active
+P0650,Fresh Milk 500Ml Economy,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1422,2015,SUP0102,0.18,28,Active
+P0651,Yoghurt 250Ml Mini,Food & Grocery,Dairy & Eggs,Tanga Fresh,250 ml,1535,2164,SUP0032,0.18,48,Active
+P0652,Mineral Water 5L Economy,Food & Grocery,Beverages,Uhai,5 L,2244,3180,SUP0035,0.18,71,Active
+P0653,Eraser Jumbo,Stationery,School & Office,Staedtler,1 piece,272,357,SUP0090,0.18,47,Active
+P0654,Oranges 1Kg Large,Fresh Produce,Fruits,Local,1 kg,1715,2185,SUP0062,0.0,38,Active
+P0655,Pepsi 500Ml Mini Pack,Food & Grocery,Beverages,Pepsi,500 ml,774,993,SUP0002,0.18,51,Discontinued
+P0656,Sugar 2Kg Large,Food & Grocery,Sugar & Salt,Kagera,2 kg,2644,3753,SUP0150,0.18,98,Active
+P0657,Coca Cola 2L Mini,Food & Grocery,Beverages,Coca Cola,2 L,4508,5707,SUP0089,0.18,20,Active
+P0658,Margarine 500G Mini Pack,Food & Grocery,Cooking Oil & Fats,Blue Band,500 g,4163,5942,SUP0128,0.18,73,Active
+P0659,Conditioner 200Ml Mini Pack,Household,Personal Care,Pantene,200 ml,3727,4765,SUP0091,0.18,54,Active
+P0660,Dishwashing Liquid 500Ml Large,Household,Cleaning Supplies,Sunlight,500 ml,4369,5994,SUP0036,0.18,24,Active
+P0661,Glue Stick 20G Economy,Stationery,School & Office,Pritt,20 g,1772,2246,SUP0125,0.18,58,Active
+P0662,Rice 2Kg Jumbo,Food & Grocery,Rice & Grains,Pishori,2 kg,3378,4301,SUP0121,0.18,87,Discontinued
+P0663,Pawpaw 1 Piece Family Pack,Fresh Produce,Fruits,Local,1 piece,3756,5436,SUP0067,0.0,84,Active
+P0664,Chicken Drumsticks 1Kg Mini Pack,Fresh Produce,Meat & Fish,Local Farm,1 kg,4907,6185,SUP0085,0.0,34,Active
+P0665,Eraser Economy,Stationery,School & Office,Staedtler,1 piece,257,329,SUP0090,0.18,25,Active
+P0666,Popcorn 80G Family Pack,Food & Grocery,Snacks & Confectionery,Azam,80 g,593,771,SUP0085,0.18,98,Active
+P0667,Bath Soap 125G Mini,Household,Personal Care,Dettol,125 g,750,945,SUP0029,0.18,88,Active
+P0668,Beans 1Kg Economy,Food & Grocery,Rice & Grains,Local,1 kg,3221,4071,SUP0117,0.18,50,Active
+P0669,Oranges 1Kg Jumbo,Fresh Produce,Fruits,Local,1 kg,1691,2180,SUP0062,0.0,61,Active
+P0670,Butter 250G Family Pack,Food & Grocery,Dairy & Eggs,Lato,250 g,2847,3693,SUP0122,0.18,72,Active
+P0671,Lollipops Pack Large,Food & Grocery,Snacks & Confectionery,Chupa Chups,20 pieces,918,1254,SUP0032,0.18,26,Active
+P0672,Croissant Large,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,1524,2043,SUP0089,0.18,69,Active
+P0673,Bath Soap 100G Mini Pack,Household,Personal Care,Geisha,100 g,634,837,SUP0083,0.18,54,Active
+P0674,Bread 400G Mini,Food & Grocery,Bread & Bakery,Supa Loaf,400 g,1762,2223,SUP0118,0.18,37,Active
+P0675,Shampoo 200Ml Economy,Household,Personal Care,Head & Shoulders,200 ml,6346,8897,SUP0146,0.18,48,Active
+P0676,Watermelon 1 Piece Large,Fresh Produce,Fruits,Local,1 piece,5755,7928,SUP0132,0.0,98,Active
+P0677,Garlic 100G Jumbo,Fresh Produce,Vegetables,Local,100 g,1440,1824,SUP0035,0.0,86,Active
+P0678,Azam Cola 500Ml Jumbo,Food & Grocery,Beverages,Azam,500 ml,774,1039,SUP0114,0.18,21,Active
+P0679,Coffee 200G Large,Food & Grocery,Tea & Coffee,Africafe,200 g,3298,4504,SUP0023,0.18,95,Discontinued
+P0680,Cucumber 1 Piece Mini,Fresh Produce,Vegetables,Local,1 piece,936,1178,SUP0119,0.0,80,Active
+P0681,Cotton Buds 100S Mini,Household,Personal Care,Johnson,100 pieces,1338,1778,SUP0055,0.18,32,Active
+P0682,Tea Bags 50S Mini,Food & Grocery,Tea & Coffee,Tatepa,50 bags,2644,3311,SUP0033,0.18,72,Discontinued
+P0683,Bread Brown 600G Family Pack,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1563,2156,SUP0033,0.18,31,Active
+P0684,Exercise Book 48Pg Family Pack,Stationery,School & Office,Campaign,1 piece,373,500,SUP0090,0.18,93,Active
+P0685,Wheat Flour 2Kg Economy,Food & Grocery,Rice & Grains,Mrema,2 kg,3290,4203,SUP0041,0.18,71,Active
+P0686,Wafers 100G Mini Pack,Food & Grocery,Snacks & Confectionery,Loacker,100 g,2096,2885,SUP0072,0.18,100,Active
+P0687,Ruler 30Cm Family Pack,Stationery,School & Office,Helix,1 piece,644,843,SUP0138,0.18,54,Active
+P0688,Grapes 500G Jumbo,Fresh Produce,Fruits,Imported,500 g,5963,7700,SUP0051,0.0,30,Active
+P0689,Biscuits Chocolate 150G Mini Pack,Food & Grocery,Snacks & Confectionery,Azam,150 g,2329,3151,SUP0053,0.18,66,Active
+P0690,Butter 250G Economy,Food & Grocery,Dairy & Eggs,Lato,250 g,3546,4871,SUP0122,0.18,66,Active
+P0691,Sausages 500G Jumbo,Fresh Produce,Meat & Fish,Victoria Foods,500 g,6838,9314,SUP0119,0.0,46,Active
+P0692,Biscuits Chocolate 150G Large,Food & Grocery,Snacks & Confectionery,Azam,150 g,1606,2215,SUP0053,0.18,94,Active
+P0693,A4 Paper Ream 500S Large,Stationery,School & Office,Bic,500 sheets,12578,17636,SUP0094,0.18,61,Active
+P0694,Chilli Sauce 250G Jumbo,Food & Grocery,Spices & Condiments,Azam,250 g,1865,2434,SUP0123,0.18,28,Active
+P0695,Toothbrush Economy,Household,Personal Care,Colgate,1 piece,1475,2088,SUP0084,0.18,80,Active
+P0696,Pen Blue Jumbo,Stationery,School & Office,Bic,1 piece,658,881,SUP0057,0.18,67,Active
+P0697,Sharpener Mini,Stationery,School & Office,Helix,1 piece,237,338,SUP0113,0.18,31,Active
+P0698,Mirinda 500Ml Family Pack,Food & Grocery,Beverages,Pepsi,500 ml,1321,1671,SUP0102,0.18,41,Active
+P0699,A4 Paper Ream 500S Large,Stationery,School & Office,Double A,500 sheets,10832,15435,SUP0078,0.18,86,Discontinued
+P0700,Maize Flour 1Kg Family Pack,Food & Grocery,Rice & Grains,Azania,1 kg,1524,2112,SUP0043,0.18,36,Active
+P0701,Detergent 1L Economy,Household,Cleaning Supplies,Jemp,1 L,3375,4233,SUP0077,0.18,44,Active
+P0702,Tea Leaves 500G Jumbo,Food & Grocery,Tea & Coffee,Tatepa,500 g,6157,8203,SUP0064,0.18,63,Active
+P0703,Peanut Butter 400G Economy,Food & Grocery,Canned & Packaged,Freska,400 g,4801,6670,SUP0004,0.18,90,Active
+P0704,Canned Sweetcorn 340G Jumbo,Food & Grocery,Canned & Packaged,Tusker,340 g,1495,2104,SUP0004,0.18,41,Active
+P0705,Tea Leaves 250G Economy,Food & Grocery,Tea & Coffee,Tatepa,250 g,2254,2947,SUP0143,0.18,26,Active
+P0706,Ginger Powder 50G Economy,Food & Grocery,Spices & Condiments,Sancho,50 g,1584,2175,SUP0033,0.18,40,Active
+P0707,Mixed Spices 100G Large,Food & Grocery,Spices & Condiments,Sancho,100 g,1926,2730,SUP0010,0.18,39,Active
+P0708,Cheese 200G Mini,Food & Grocery,Dairy & Eggs,President,200 g,9620,13130,SUP0020,0.18,76,Active
+P0709,Mineral Water 1.5L Large,Food & Grocery,Beverages,Uhai,1.5 L,1021,1283,SUP0028,0.18,60,Discontinued
+P0710,Croissant Family Pack,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,945,1365,SUP0089,0.18,88,Active
+P0711,Wheat Flour 2Kg Economy,Food & Grocery,Rice & Grains,Mrema,2 kg,5219,7325,SUP0041,0.18,78,Discontinued
+P0712,Coca Cola 1.5L Mini,Food & Grocery,Beverages,Coca Cola,1.5 L,3419,4647,SUP0115,0.18,84,Active
+P0713,School Bag Family Pack,Stationery,School & Office,Puma,1 piece,18799,24588,SUP0144,0.18,93,Active
+P0714,Spinach 1 Bunch Mini Pack,Fresh Produce,Vegetables,Local,1 bunch,889,1189,SUP0028,0.0,34,Active
+P0715,Sugar 2Kg Large,Food & Grocery,Sugar & Salt,Kagera,2 kg,6171,7857,SUP0150,0.18,23,Active
+P0716,Energy Drink 250Ml Economy,Food & Grocery,Beverages,Red Bull,250 ml,2524,3319,SUP0025,0.18,97,Active
+P0717,Bananas 1Kg Jumbo,Fresh Produce,Fruits,Local,1 kg,1254,1802,SUP0150,0.0,55,Active
+P0718,Ghee 400G Jumbo,Food & Grocery,Cooking Oil & Fats,Lato,400 g,11290,15641,SUP0062,0.18,31,Discontinued
+P0719,Washing Powder 2Kg Large,Household,Cleaning Supplies,Omo,2 kg,10517,14414,SUP0065,0.18,85,Discontinued
+P0720,Exercise Book 96Pg Family Pack,Stationery,School & Office,Campaign,1 piece,909,1266,SUP0095,0.18,74,Active
+P0721,Chewing Gum Mini,Food & Grocery,Snacks & Confectionery,Wrigley,pack,446,588,SUP0030,0.18,77,Active
+P0722,Margarine 500G Large,Food & Grocery,Cooking Oil & Fats,Blue Band,500 g,4485,6004,SUP0128,0.18,73,Active
+P0723,Mixed Spices 100G Large,Food & Grocery,Spices & Condiments,Sancho,100 g,1679,2424,SUP0010,0.18,74,Active
+P0724,Dishwashing Liquid 750Ml Large,Household,Cleaning Supplies,Sunlight,750 ml,5229,7161,SUP0097,0.18,38,Active
+P0725,Conditioner 200Ml Jumbo,Household,Personal Care,Pantene,200 ml,10689,13502,SUP0091,0.18,95,Active
+P0726,Margarine 500G Mini,Food & Grocery,Cooking Oil & Fats,Blue Band,500 g,3139,4497,SUP0128,0.18,73,Active
+P0727,Bath Soap 150G Mini Pack,Household,Personal Care,Protex,150 g,1712,2453,SUP0013,0.18,45,Active
+P0728,Nuts Mixed 200G Family Pack,Food & Grocery,Snacks & Confectionery,Fresh,200 g,3638,4578,SUP0129,0.18,58,Active
+P0729,Canned Sweetcorn 340G Economy,Food & Grocery,Canned & Packaged,Tusker,340 g,2869,3852,SUP0004,0.18,23,Active
+P0730,Coca Cola 1.5L Family Pack,Food & Grocery,Beverages,Coca Cola,1.5 L,1661,2289,SUP0115,0.18,80,Active
+P0731,Exercise Book 96Pg Family Pack,Stationery,School & Office,Campaign,1 piece,934,1259,SUP0095,0.18,51,Active
+P0732,Curry Powder 100G Economy,Food & Grocery,Spices & Condiments,Sancho,100 g,2298,2903,SUP0044,0.18,66,Active
+P0733,Spinach 1 Bunch Economy,Fresh Produce,Vegetables,Local,1 bunch,861,1184,SUP0028,0.0,80,Discontinued
+P0734,Eggs Tray 30 Family Pack,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,11965,16332,SUP0089,0.18,53,Active
+P0735,Salt 500G Large,Food & Grocery,Sugar & Salt,Mabibo,500 g,335,477,SUP0064,0.18,37,Active
+P0736,Salt 1Kg Family Pack,Food & Grocery,Sugar & Salt,Mabibo,1 kg,651,896,SUP0080,0.18,65,Active
+P0737,Vinegar 500Ml Jumbo,Food & Grocery,Spices & Condiments,Azam,500 ml,1165,1474,SUP0024,0.18,44,Active
+P0738,Mountain Dew 500Ml Mini,Food & Grocery,Beverages,Pepsi,500 ml,1143,1466,SUP0081,0.18,61,Active
+P0739,Eraser Family Pack,Stationery,School & Office,Staedtler,1 piece,187,259,SUP0090,0.18,66,Active
+P0740,Ginger 100G Family Pack,Fresh Produce,Vegetables,Local,100 g,1089,1364,SUP0043,0.0,86,Active
+P0741,Deodorant 50Ml Economy,Household,Personal Care,Nivea,50 ml,4542,6504,SUP0015,0.18,33,Active
+P0742,Tissue Paper 10-Pack Large,Household,Personal Care,Rosy,10 pieces,6031,8497,SUP0142,0.18,91,Active
+P0743,Baby Wipes 80S Jumbo,Household,Baby Care,Pampers,80 pieces,5745,7988,SUP0127,0.18,34,Active
+P0744,Cooking Oil 500Ml Mini,Food & Grocery,Cooking Oil & Fats,Golden Fry,500 ml,3157,4529,SUP0141,0.18,81,Active
+P0745,Ruler 30Cm Family Pack,Stationery,School & Office,Helix,1 piece,352,471,SUP0138,0.18,96,Active
+P0746,Biscuits Ginger 200G Large,Food & Grocery,Snacks & Confectionery,Mcvities,200 g,2888,3626,SUP0002,0.18,35,Active
+P0747,Sharpener Large,Stationery,School & Office,Helix,1 piece,465,609,SUP0113,0.18,46,Active
+P0748,Vegetable Oil 1L Economy,Food & Grocery,Cooking Oil & Fats,Soya,1 L,4602,6474,SUP0124,0.18,29,Active
+P0749,Body Lotion 400Ml Economy,Household,Personal Care,Nivea,400 ml,2945,3744,SUP0091,0.18,85,Active
+P0750,Shampoo 340Ml Mini,Household,Personal Care,Pantene,340 ml,11972,15068,SUP0130,0.18,58,Active
+P0751,Fresh Milk 500Ml Mini,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1887,2436,SUP0102,0.18,45,Active
+P0752,Chocolate Bar 45G Mini,Food & Grocery,Snacks & Confectionery,Cadbury,45 g,973,1380,SUP0038,0.18,55,Discontinued
+P0753,Chocolate Bar 45G Family Pack,Food & Grocery,Snacks & Confectionery,Cadbury,45 g,1134,1531,SUP0038,0.18,98,Active
+P0754,Green Peppers 500G Mini,Fresh Produce,Vegetables,Local,500 g,1172,1600,SUP0027,0.0,21,Active
+P0755,Glue Stick 20G Large,Stationery,School & Office,Pritt,20 g,2432,3123,SUP0125,0.18,88,Active
+P0756,Pasteurized Milk 1L Large,Food & Grocery,Dairy & Eggs,Lato,1 L,3610,5127,SUP0122,0.18,80,Active
+P0757,Apples 1Kg Large,Fresh Produce,Fruits,Imported,1 kg,4014,5786,SUP0026,0.0,43,Active
+P0758,Nuts Mixed 200G Economy,Food & Grocery,Snacks & Confectionery,Fresh,200 g,2245,2908,SUP0129,0.18,34,Active
+P0759,Pasta 500G Mini,Food & Grocery,Canned & Packaged,Azam,500 g,1810,2450,SUP0024,0.18,83,Active
+P0760,School Bag Family Pack,Stationery,School & Office,Puma,1 piece,20738,26090,SUP0144,0.18,61,Active
+P0761,Cashew Nuts 200G Family Pack,Food & Grocery,Snacks & Confectionery,Tanzania,200 g,6731,9404,SUP0080,0.18,76,Active
+P0762,Bar Soap 500G Family Pack,Household,Cleaning Supplies,Rosa,500 g,2537,3388,SUP0065,0.18,28,Active
+P0763,Conditioner 200Ml Mini Pack,Household,Personal Care,Pantene,200 ml,5675,7108,SUP0091,0.18,82,Active
+P0764,Washing Powder 500G Economy,Household,Cleaning Supplies,Omo,500 g,3058,4236,SUP0015,0.18,35,Active
+P0765,Washing Powder 1Kg Mini Pack,Household,Cleaning Supplies,Tbo,1 kg,3781,4803,SUP0086,0.18,41,Active
+P0766,Mineral Water 500Ml Family Pack,Food & Grocery,Beverages,Salama,500 ml,307,435,SUP0030,0.18,71,Active
+P0767,Bleach 1L Mini Pack,Household,Cleaning Supplies,Jemp,1 L,1871,2624,SUP0065,0.18,94,Active
+P0768,Prawns 500G Economy,Fresh Produce,Meat & Fish,Indian Ocean,500 g,9219,12752,SUP0027,0.0,71,Discontinued
+P0769,Baby Diapers Medium 30S Family Pack,Household,Baby Care,Pampers,30 pieces,7049,9452,SUP0074,0.18,35,Active
+P0770,Tissue Paper 4-Roll Large,Household,Personal Care,Rosy,4 rolls,3636,4642,SUP0014,0.18,32,Active
+P0771,Cooking Oil 2L Economy,Food & Grocery,Cooking Oil & Fats,Golden Fry,2 L,8612,12439,SUP0137,0.18,68,Active
+P0772,Peanut Butter 400G Large,Food & Grocery,Canned & Packaged,Freska,400 g,3295,4529,SUP0004,0.18,29,Active
+P0773,Baby Diapers Medium 30S Economy,Household,Baby Care,Huggies,30 pieces,15727,20293,SUP0120,0.18,83,Active
+P0774,Tomato Sauce 500G Jumbo,Food & Grocery,Spices & Condiments,Azam,500 g,1786,2539,SUP0040,0.18,89,Active
+P0775,Green Grams 500G Economy,Food & Grocery,Rice & Grains,Local,500 g,3258,4150,SUP0053,0.18,77,Active
+P0776,Lollipops Pack Economy,Food & Grocery,Snacks & Confectionery,Chupa Chups,20 pieces,1790,2249,SUP0032,0.18,91,Active
+P0777,Canned Sweetcorn 340G Mini Pack,Food & Grocery,Canned & Packaged,Tusker,340 g,1599,2136,SUP0004,0.18,59,Active
+P0778,Deodorant 50Ml Mini,Household,Personal Care,Nivea,50 ml,6083,8200,SUP0015,0.18,90,Active
+P0779,Cucumber 1 Piece Economy,Fresh Produce,Vegetables,Local,1 piece,1008,1432,SUP0119,0.0,84,Active
+P0780,Tomato Sauce 250G Economy,Food & Grocery,Spices & Condiments,Azam,250 g,1390,1842,SUP0040,0.18,65,Active
+P0781,Ginger Powder 50G Family Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,484,662,SUP0033,0.18,36,Active
+P0782,Chocolate Bar 45G Mini Pack,Food & Grocery,Snacks & Confectionery,Cadbury,45 g,2106,2954,SUP0038,0.18,100,Active
+P0783,Fresh Milk 500Ml Economy,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1021,1349,SUP0102,0.18,64,Active
+P0784,Tea Leaves 250G Large,Food & Grocery,Tea & Coffee,Chai Bora,250 g,1573,2064,SUP0044,0.18,30,Active
+P0785,Cooking Oil 5L Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,9243,11867,SUP0150,0.18,88,Active
+P0786,Bath Soap 100G Mini Pack,Household,Personal Care,Geisha,100 g,1439,1962,SUP0083,0.18,73,Active
+P0787,A4 Paper Ream 500S Economy,Stationery,School & Office,Double A,500 sheets,12028,17406,SUP0078,0.18,68,Active
+P0788,Macaroni 500G Jumbo,Food & Grocery,Canned & Packaged,Bakhresa,500 g,996,1342,SUP0075,0.18,46,Active
+P0789,Tissue Paper 10-Pack Mini Pack,Household,Personal Care,Rosy,10 pieces,3484,4783,SUP0142,0.18,66,Discontinued
+P0790,Mineral Water 5L Economy,Food & Grocery,Beverages,Uhai,5 L,3242,4684,SUP0035,0.18,29,Active
+P0791,Baby Food 200G Large,Household,Baby Care,Cerelac,200 g,4049,5099,SUP0055,0.18,93,Active
+P0792,Energy Drink 250Ml Jumbo,Food & Grocery,Beverages,Azam Power,250 ml,2505,3177,SUP0010,0.18,94,Active
+P0793,Biscuits Cream 200G Family Pack,Food & Grocery,Snacks & Confectionery,Azam,200 g,743,1047,SUP0118,0.18,80,Active
+P0794,Chocolate Bar 50G Mini,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,2322,3042,SUP0149,0.18,58,Active
+P0795,Baby Shampoo 200Ml Family Pack,Household,Baby Care,Johnson,200 ml,3650,4856,SUP0099,0.18,99,Active
+P0796,Exercise Book 48Pg Jumbo,Stationery,School & Office,Campaign,1 piece,387,485,SUP0090,0.18,86,Active
+P0797,Garlic 100G Economy,Fresh Produce,Vegetables,Local,100 g,662,954,SUP0035,0.0,79,Active
+P0798,Frozen Fish 1Kg Jumbo,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,9867,14016,SUP0035,0.0,75,Discontinued
+P0799,Chicken Drumsticks 1Kg Mini,Fresh Produce,Meat & Fish,Local Farm,1 kg,7755,10258,SUP0085,0.0,38,Active
+P0800,Eraser Family Pack,Stationery,School & Office,Staedtler,1 piece,365,486,SUP0090,0.18,28,Active
+P0801,Dishwashing Liquid 500Ml Family Pack,Household,Cleaning Supplies,Sunlight,500 ml,3976,5483,SUP0036,0.18,52,Active
+P0802,Tea Bags 100S Economy,Food & Grocery,Tea & Coffee,Tatepa,100 bags,3009,3851,SUP0024,0.18,23,Active
+P0803,Canned Sardines 155G Economy,Food & Grocery,Canned & Packaged,Rage,155 g,1790,2592,SUP0121,0.18,74,Active
+P0804,Lentils 500G Large,Food & Grocery,Rice & Grains,Local,500 g,1155,1475,SUP0054,0.18,53,Active
+P0805,Garlic Powder 50G Mini Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,1062,1464,SUP0098,0.18,25,Discontinued
+P0806,Deodorant 50Ml Mini,Household,Personal Care,Nivea,50 ml,2620,3744,SUP0015,0.18,60,Active
+P0807,Cooking Oil 5L Economy,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,25391,35149,SUP0150,0.18,31,Active
+P0808,Cakes Chocolate Large,Food & Grocery,Bread & Bakery,Golden Swan,400 g,2326,3249,SUP0107,0.18,35,Active
+P0809,Ginger 100G Jumbo,Fresh Produce,Vegetables,Local,100 g,551,786,SUP0043,0.0,50,Active
+P0810,Pasta 500G Family Pack,Food & Grocery,Canned & Packaged,Azam,500 g,2640,3689,SUP0024,0.18,50,Discontinued
+P0811,Azam Cola 500Ml Large,Food & Grocery,Beverages,Azam,500 ml,422,545,SUP0114,0.18,55,Active
+P0812,Instant Coffee 200G Jumbo,Food & Grocery,Tea & Coffee,Nescafe,200 g,2680,3635,SUP0122,0.18,34,Active
+P0813,Bleach 1L Economy,Household,Cleaning Supplies,Jemp,1 L,2284,3295,SUP0065,0.18,38,Active
+P0814,Glue Stick 20G Family Pack,Stationery,School & Office,Pritt,20 g,2165,2715,SUP0125,0.18,97,Active
+P0815,Exercise Book 200Pg Mini,Stationery,School & Office,Campaign,1 piece,1920,2702,SUP0022,0.18,50,Active
+P0816,Cashew Nuts 200G Family Pack,Food & Grocery,Snacks & Confectionery,Tanzania,200 g,8282,11513,SUP0080,0.18,35,Active
+P0817,Tea Bags 100S Economy,Food & Grocery,Tea & Coffee,Tatepa,100 bags,3799,5440,SUP0024,0.18,70,Discontinued
+P0818,Instant Coffee 200G Family Pack,Food & Grocery,Tea & Coffee,Nescafe,200 g,2916,4124,SUP0122,0.18,50,Active
+P0819,Fanta Orange 500Ml Economy,Food & Grocery,Beverages,Coca Cola,500 ml,1041,1484,SUP0137,0.18,72,Active
+P0820,Curry Powder 100G Mini,Food & Grocery,Spices & Condiments,Sancho,100 g,2001,2877,SUP0044,0.18,80,Active
+P0821,Biscuits Chocolate 150G Mini Pack,Food & Grocery,Snacks & Confectionery,Azam,150 g,1390,1992,SUP0053,0.18,32,Active
+P0822,A4 Paper Ream 500S Family Pack,Stationery,School & Office,Double A,500 sheets,10962,14473,SUP0078,0.18,97,Active
+P0823,Onions 1Kg Mini Pack,Fresh Produce,Vegetables,Local,1 kg,940,1305,SUP0150,0.0,26,Active
+P0824,Mineral Water 1.5L Mini Pack,Food & Grocery,Beverages,Uhai,1.5 L,885,1219,SUP0028,0.18,20,Active
+P0825,Chicken Drumsticks 1Kg Family Pack,Fresh Produce,Meat & Fish,Local Farm,1 kg,5865,7427,SUP0085,0.0,40,Active
+P0826,Colored Pencils 12S Mini Pack,Stationery,School & Office,Faber Castell,12 pieces,5873,8336,SUP0060,0.18,72,Active
+P0827,Spaghetti 500G Economy,Food & Grocery,Canned & Packaged,Bakhresa,500 g,1913,2672,SUP0147,0.18,53,Active
+P0828,Oranges 1Kg Family Pack,Fresh Produce,Fruits,Local,1 kg,2905,3746,SUP0062,0.0,73,Active
+P0829,Washing Powder 2Kg Economy,Household,Cleaning Supplies,Omo,2 kg,16316,23280,SUP0065,0.18,48,Active
+P0830,Maize Flour 1Kg Jumbo,Food & Grocery,Rice & Grains,Azania,1 kg,1992,2739,SUP0043,0.18,31,Discontinued
+P0831,Mineral Water 500Ml Family Pack,Food & Grocery,Beverages,Salama,500 ml,595,763,SUP0030,0.18,71,Active
+P0832,Pineapple 1 Piece Family Pack,Fresh Produce,Fruits,Local,1 piece,1496,2156,SUP0085,0.0,41,Discontinued
+P0833,Eggs Tray 30 Mini,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,14880,19895,SUP0089,0.18,78,Active
+P0834,Sanitary Pads 14S Mini,Household,Personal Care,Always,14 pieces,2881,3718,SUP0014,0.18,54,Active
+P0835,Sanitary Pads 14S Economy,Household,Personal Care,Always,14 pieces,2394,3402,SUP0014,0.18,96,Active
+P0836,Ginger Powder 50G Mini Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,1241,1655,SUP0033,0.18,72,Active
+P0837,Beans 1Kg Family Pack,Food & Grocery,Rice & Grains,Local,1 kg,4973,6450,SUP0117,0.18,77,Active
+P0838,Wafers 100G Jumbo,Food & Grocery,Snacks & Confectionery,Loacker,100 g,2674,3587,SUP0072,0.18,21,Active
+P0839,Macaroni 500G Mini Pack,Food & Grocery,Canned & Packaged,Bakhresa,500 g,1689,2182,SUP0075,0.18,69,Active
+P0840,Mangoes 1Kg Family Pack,Fresh Produce,Fruits,Local,1 kg,1462,1990,SUP0043,0.0,26,Active
+P0841,Tea Bags 100S Economy,Food & Grocery,Tea & Coffee,Tatepa,100 bags,6534,9470,SUP0024,0.18,96,Active
+P0842,Sugar 1Kg Mini,Food & Grocery,Sugar & Salt,Kagera,1 kg,1942,2668,SUP0137,0.18,58,Discontinued
+P0843,Exercise Book 48Pg Family Pack,Stationery,School & Office,Campaign,1 piece,351,501,SUP0090,0.18,25,Active
+P0844,Tomato Sauce 500G Large,Food & Grocery,Spices & Condiments,Azam,500 g,2208,3170,SUP0040,0.18,79,Active
+P0845,Spaghetti 500G Mini Pack,Food & Grocery,Canned & Packaged,Bakhresa,500 g,2036,2602,SUP0147,0.18,34,Active
+P0846,Bread 400G Economy,Food & Grocery,Bread & Bakery,Supa Loaf,400 g,2071,2934,SUP0118,0.18,66,Discontinued
+P0847,Ginger Powder 50G Family Pack,Food & Grocery,Spices & Condiments,Sancho,50 g,1162,1629,SUP0033,0.18,53,Active
+P0848,Air Freshener 300Ml Large,Household,Cleaning Supplies,Air Wick,300 ml,3423,4959,SUP0145,0.18,39,Active
+P0849,Frozen Chicken 1Kg Mini Pack,Fresh Produce,Meat & Fish,Goldvest,1 kg,10095,12726,SUP0028,0.0,39,Active
+P0850,Mountain Dew 500Ml Mini,Food & Grocery,Beverages,Pepsi,500 ml,985,1263,SUP0081,0.18,79,Active
+P0851,Sanitary Pads 14S Mini,Household,Personal Care,Always,14 pieces,4002,5793,SUP0014,0.18,91,Active
+P0852,Sanitary Pads 14S Mini,Household,Personal Care,Always,14 pieces,6091,8669,SUP0014,0.18,35,Active
+P0853,Orange Juice 1L Family Pack,Food & Grocery,Beverages,Pick N Peel,1 L,2727,3500,SUP0004,0.18,85,Active
+P0854,Spinach 1 Bunch Mini Pack,Fresh Produce,Vegetables,Local,1 bunch,658,899,SUP0028,0.0,20,Active
+P0855,Cucumber 1 Piece Large,Fresh Produce,Vegetables,Local,1 piece,934,1181,SUP0119,0.0,83,Active
+P0856,Honey 500G Mini,Food & Grocery,Canned & Packaged,Tanzania Honey,500 g,5076,7341,SUP0067,0.18,35,Active
+P0857,Oranges 1Kg Mini,Fresh Produce,Fruits,Local,1 kg,3001,3843,SUP0062,0.0,30,Active
+P0858,Geometry Set Mini Pack,Stationery,School & Office,Helix,1 set,4411,6068,SUP0045,0.18,54,Active
+P0859,Rice 2Kg Family Pack,Food & Grocery,Rice & Grains,Pishori,2 kg,7738,10687,SUP0121,0.18,77,Active
+P0860,Green Peppers 500G Large,Fresh Produce,Vegetables,Local,500 g,1477,1860,SUP0027,0.0,56,Active
+P0861,Salt 500G Mini Pack,Food & Grocery,Sugar & Salt,Mabibo,500 g,207,298,SUP0064,0.18,68,Active
+P0862,Instant Coffee 200G Large,Food & Grocery,Tea & Coffee,Nescafe,200 g,3947,5542,SUP0122,0.18,71,Active
+P0863,Mango Juice 1L Large,Food & Grocery,Beverages,Pick N Peel,1 L,3947,5251,SUP0040,0.18,39,Active
+P0864,Razor Blades 5-Pack Economy,Household,Personal Care,Gillette,5 pieces,5627,8071,SUP0008,0.18,97,Active
+P0865,Exercise Book 96Pg Mini,Stationery,School & Office,Campaign,1 piece,1450,1961,SUP0095,0.18,82,Active
+P0866,Washing Powder 1Kg Economy,Household,Cleaning Supplies,Omo,1 kg,3991,5467,SUP0142,0.18,31,Active
+P0867,Wafers 100G Jumbo,Food & Grocery,Snacks & Confectionery,Loacker,100 g,1365,1878,SUP0072,0.18,31,Active
+P0868,Biscuits Ginger 200G Economy,Food & Grocery,Snacks & Confectionery,Mcvities,200 g,2796,3857,SUP0002,0.18,39,Discontinued
+P0869,Baby Wipes 80S Mini Pack,Household,Baby Care,Pampers,80 pieces,5386,6822,SUP0127,0.18,79,Active
+P0870,Body Lotion 400Ml Family Pack,Household,Personal Care,Vaseline,400 ml,3318,4232,SUP0008,0.18,58,Active
+P0871,Baby Diapers Medium 30S Economy,Household,Baby Care,Huggies,30 pieces,8782,11061,SUP0120,0.18,29,Active
+P0872,Baby Diapers Large 28S Mini,Household,Baby Care,Pampers,28 pieces,13549,18055,SUP0086,0.18,79,Active
+P0873,Green Peppers 500G Family Pack,Fresh Produce,Vegetables,Local,500 g,1868,2553,SUP0027,0.0,84,Active
+P0874,Exercise Book 200Pg Economy,Stationery,School & Office,Campaign,1 piece,961,1236,SUP0022,0.18,70,Active
+P0875,Dishwashing Liquid 750Ml Mini Pack,Household,Cleaning Supplies,Sunlight,750 ml,2823,3860,SUP0097,0.18,78,Active
+P0876,Toothbrush Jumbo,Household,Personal Care,Colgate,1 piece,2016,2657,SUP0084,0.18,43,Active
+P0877,Vegetable Oil 1L Mini Pack,Food & Grocery,Cooking Oil & Fats,Soya,1 L,5911,7695,SUP0124,0.18,33,Active
+P0878,Maize Flour 2Kg Mini,Food & Grocery,Rice & Grains,Azania,2 kg,2702,3384,SUP0017,0.18,81,Active
+P0879,Bar Soap 1Kg Mini Pack,Household,Cleaning Supplies,Rosa,1 kg,5031,6894,SUP0009,0.18,82,Active
+P0880,Passion Fruit 1Kg Family Pack,Fresh Produce,Fruits,Local,1 kg,4684,6757,SUP0140,0.0,70,Active
+P0881,Margarine 500G Large,Food & Grocery,Cooking Oil & Fats,Blue Band,500 g,1980,2550,SUP0128,0.18,22,Active
+P0882,Mineral Water 500Ml Mini,Food & Grocery,Beverages,Uhai,500 ml,331,456,SUP0147,0.18,50,Active
+P0883,Chicken Drumsticks 1Kg Jumbo,Fresh Produce,Meat & Fish,Local Farm,1 kg,4752,6225,SUP0085,0.0,79,Active
+P0884,Bleach 1L Mini,Household,Cleaning Supplies,Jemp,1 L,1011,1446,SUP0065,0.18,76,Discontinued
+P0885,Shampoo 340Ml Mini,Household,Personal Care,Pantene,340 ml,11502,15723,SUP0130,0.18,45,Active
+P0886,Washing Powder 2Kg Mini,Household,Cleaning Supplies,Omo,2 kg,8517,10821,SUP0065,0.18,75,Discontinued
+P0887,Sanitary Pads 14S Mini Pack,Household,Personal Care,Always,14 pieces,4711,6577,SUP0014,0.18,57,Active
+P0888,Washing Powder 1Kg Economy,Household,Cleaning Supplies,Tbo,1 kg,3465,4833,SUP0086,0.18,82,Active
+P0889,Iodized Salt 1Kg Jumbo,Food & Grocery,Sugar & Salt,Mabibo,1 kg,373,509,SUP0121,0.18,90,Active
+P0890,Sausages 500G Economy,Fresh Produce,Meat & Fish,Victoria Foods,500 g,8051,10252,SUP0119,0.0,99,Discontinued
+P0891,Chocolate Bar 50G Economy,Food & Grocery,Snacks & Confectionery,Galaxy,50 g,2430,3047,SUP0149,0.18,56,Active
+P0892,Shampoo 340Ml Family Pack,Household,Personal Care,Pantene,340 ml,7437,10051,SUP0130,0.18,95,Active
+P0893,Biscuits Cream 200G Jumbo,Food & Grocery,Snacks & Confectionery,Azam,200 g,2203,3068,SUP0118,0.18,79,Active
+P0894,Canned Tomatoes 400G Mini Pack,Food & Grocery,Canned & Packaged,Tusker,400 g,2783,4012,SUP0043,0.18,66,Active
+P0895,Fanta Orange 500Ml Jumbo,Food & Grocery,Beverages,Coca Cola,500 ml,583,809,SUP0137,0.18,31,Active
+P0896,Bread Brown 600G Large,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1324,1815,SUP0033,0.18,32,Active
+P0897,Sanitary Pads 14S Family Pack,Household,Personal Care,Always,14 pieces,2934,3994,SUP0014,0.18,22,Active
+P0898,Tomato Sauce 500G Family Pack,Food & Grocery,Spices & Condiments,Azam,500 g,2665,3424,SUP0040,0.18,84,Active
+P0899,Cooking Oil 5L Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,15769,21658,SUP0150,0.18,35,Active
+P0900,Deodorant 50Ml Family Pack,Household,Personal Care,Nivea,50 ml,8947,12588,SUP0015,0.18,25,Active
+P0901,Carrots 1Kg Family Pack,Fresh Produce,Vegetables,Local,1 kg,2846,4043,SUP0085,0.0,85,Active
+P0902,Yoghurt 500Ml Mini Pack,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1259,1812,SUP0016,0.18,78,Discontinued
+P0903,Butter 250G Mini,Food & Grocery,Dairy & Eggs,Lato,250 g,5657,7761,SUP0122,0.18,33,Active
+P0904,Sugar 2Kg Jumbo,Food & Grocery,Sugar & Salt,Kagera,2 kg,2677,3683,SUP0150,0.18,46,Active
+P0905,Coca Cola 2L Mini Pack,Food & Grocery,Beverages,Coca Cola,2 L,2324,3110,SUP0089,0.18,84,Active
+P0906,Pasteurized Milk 1L Large,Food & Grocery,Dairy & Eggs,Lato,1 L,2823,3717,SUP0122,0.18,37,Active
+P0907,Mineral Water 5L Economy,Food & Grocery,Beverages,Uhai,5 L,4360,6120,SUP0035,0.18,20,Active
+P0908,Conditioner 200Ml Family Pack,Household,Personal Care,Pantene,200 ml,5021,6448,SUP0091,0.18,54,Active
+P0909,Dishwashing Liquid 750Ml Family Pack,Household,Cleaning Supplies,Sunlight,750 ml,4307,5595,SUP0097,0.18,87,Active
+P0910,Tea Leaves 250G Large,Food & Grocery,Tea & Coffee,Tatepa,250 g,3628,4834,SUP0143,0.18,72,Active
+P0911,Baby Diapers Small 36S Mini Pack,Household,Baby Care,Pampers,36 pieces,10215,12829,SUP0091,0.18,38,Active
+P0912,Glue Stick 20G Jumbo,Stationery,School & Office,Pritt,20 g,2394,3033,SUP0125,0.18,60,Active
+P0913,Sprite 500Ml Economy,Food & Grocery,Beverages,Coca Cola,500 ml,394,552,SUP0128,0.18,39,Active
+P0914,Salt 500G Mini Pack,Food & Grocery,Sugar & Salt,Mabibo,500 g,675,951,SUP0064,0.18,86,Discontinued
+P0915,Detergent 1L Economy,Household,Cleaning Supplies,Jemp,1 L,3842,5340,SUP0077,0.18,58,Active
+P0916,Pasta 500G Family Pack,Food & Grocery,Canned & Packaged,Azam,500 g,772,1008,SUP0024,0.18,87,Active
+P0917,Croissant Mini Pack,Food & Grocery,Bread & Bakery,Daily Bread,1 piece,891,1228,SUP0089,0.18,89,Active
+P0918,Pawpaw 1 Piece Mini Pack,Fresh Produce,Fruits,Local,1 piece,2435,3211,SUP0067,0.0,71,Active
+P0919,Canned Sweetcorn 340G Mini,Food & Grocery,Canned & Packaged,Tusker,340 g,1190,1567,SUP0004,0.18,36,Active
+P0920,Baby Shampoo 200Ml Family Pack,Household,Baby Care,Johnson,200 ml,3743,5061,SUP0099,0.18,59,Active
+P0921,Goat Meat 1Kg Large,Fresh Produce,Meat & Fish,Local Butchery,1 kg,4487,6407,SUP0132,0.0,89,Active
+P0922,Tea Bags 50S Family Pack,Food & Grocery,Tea & Coffee,Tatepa,50 bags,3142,4547,SUP0033,0.18,34,Active
+P0923,Chewing Gum Family Pack,Food & Grocery,Snacks & Confectionery,Wrigley,pack,694,916,SUP0030,0.18,26,Active
+P0924,Bread 600G Economy,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,1488,2079,SUP0143,0.18,78,Active
+P0925,Tea Bags 100S Mini Pack,Food & Grocery,Tea & Coffee,Tatepa,100 bags,6960,9487,SUP0024,0.18,100,Active
+P0926,Mangoes 1Kg Large,Fresh Produce,Fruits,Local,1 kg,2460,3214,SUP0043,0.0,93,Active
+P0927,Colored Pencils 12S Economy,Stationery,School & Office,Faber Castell,12 pieces,4569,5937,SUP0060,0.18,61,Active
+P0928,Mineral Water 500Ml Family Pack,Food & Grocery,Beverages,Dasani,500 ml,541,692,SUP0122,0.18,74,Active
+P0929,Vegetable Oil 1L Mini,Food & Grocery,Cooking Oil & Fats,Soya,1 L,1777,2537,SUP0124,0.18,80,Active
+P0930,Cooking Oil 500Ml Family Pack,Food & Grocery,Cooking Oil & Fats,Golden Fry,500 ml,2768,3682,SUP0141,0.18,91,Active
+P0931,Washing Powder 500G Family Pack,Household,Cleaning Supplies,Omo,500 g,3278,4514,SUP0015,0.18,76,Active
+P0932,Razor Blades 5-Pack Mini Pack,Household,Personal Care,Gillette,5 pieces,6877,9729,SUP0008,0.18,38,Active
+P0933,Deodorant 50Ml Mini Pack,Household,Personal Care,Nivea,50 ml,5333,7698,SUP0015,0.18,85,Active
+P0934,Eggs Tray 30 Mini Pack,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,7723,10384,SUP0089,0.18,40,Discontinued
+P0935,Wafers 100G Mini,Food & Grocery,Snacks & Confectionery,Loacker,100 g,2457,3272,SUP0072,0.18,35,Active
+P0936,Vinegar 500Ml Mini,Food & Grocery,Spices & Condiments,Azam,500 ml,1026,1306,SUP0024,0.18,59,Discontinued
+P0937,Canned Sweetcorn 340G Family Pack,Food & Grocery,Canned & Packaged,Tusker,340 g,2633,3707,SUP0004,0.18,38,Active
+P0938,Detergent 1L Mini,Household,Cleaning Supplies,Jemp,1 L,4002,5246,SUP0077,0.18,56,Active
+P0939,Razor Blades 5-Pack Mini,Household,Personal Care,Gillette,5 pieces,2398,3164,SUP0008,0.18,25,Active
+P0940,Cucumber 1 Piece Family Pack,Fresh Produce,Vegetables,Local,1 piece,1120,1601,SUP0119,0.0,68,Active
+P0941,Avocado 1Kg Large,Fresh Produce,Fruits,Local,1 kg,4053,5475,SUP0066,0.0,78,Active
+P0942,Exercise Book 96Pg Economy,Stationery,School & Office,Campaign,1 piece,600,837,SUP0095,0.18,31,Active
+P0943,Exercise Book 96Pg Jumbo,Stationery,School & Office,Campaign,1 piece,924,1198,SUP0095,0.18,70,Active
+P0944,Sugar 1Kg Mini Pack,Food & Grocery,Sugar & Salt,Kagera,1 kg,4048,5655,SUP0137,0.18,31,Active
+P0945,Geometry Set Mini,Stationery,School & Office,Helix,1 set,4911,6920,SUP0045,0.18,59,Active
+P0946,Bread 600G Mini Pack,Food & Grocery,Bread & Bakery,Supa Loaf,600 g,2104,2710,SUP0143,0.18,99,Active
+P0947,Salt 1Kg Jumbo,Food & Grocery,Sugar & Salt,Mabibo,1 kg,801,1121,SUP0080,0.18,84,Active
+P0948,Eggs Tray 30 Mini Pack,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,17959,23094,SUP0089,0.18,22,Active
+P0949,Orange Juice 1L Large,Food & Grocery,Beverages,Pick N Peel,1 L,6172,8750,SUP0004,0.18,94,Active
+P0950,Baby Formula 900G Jumbo,Household,Baby Care,Lactogen,900 g,15599,21335,SUP0083,0.18,82,Active
+P0951,Maize Flour 1Kg Family Pack,Food & Grocery,Rice & Grains,Azania,1 kg,1565,2086,SUP0043,0.18,87,Active
+P0952,Instant Coffee 200G Mini,Food & Grocery,Tea & Coffee,Nescafe,200 g,3084,3916,SUP0122,0.18,41,Active
+P0953,Mountain Dew 500Ml Family Pack,Food & Grocery,Beverages,Pepsi,500 ml,1351,1730,SUP0081,0.18,72,Active
+P0954,Iodized Salt 1Kg Jumbo,Food & Grocery,Sugar & Salt,Mabibo,1 kg,1370,1762,SUP0121,0.18,27,Active
+P0955,Pasteurized Milk 1L Family Pack,Food & Grocery,Dairy & Eggs,Lato,1 L,1370,1957,SUP0122,0.18,53,Active
+P0956,Eggs Tray 30 Mini,Food & Grocery,Dairy & Eggs,Local Farm,30 pieces,7581,10616,SUP0089,0.18,95,Active
+P0957,Baby Diapers Medium 30S Jumbo,Household,Baby Care,Pampers,30 pieces,10535,13411,SUP0074,0.18,27,Active
+P0958,Potatoes 1Kg Economy,Fresh Produce,Vegetables,Local,1 kg,717,900,SUP0067,0.0,49,Active
+P0959,Maize Flour 2Kg Family Pack,Food & Grocery,Rice & Grains,Azania,2 kg,3293,4502,SUP0017,0.18,32,Active
+P0960,Carrots 1Kg Mini Pack,Fresh Produce,Vegetables,Local,1 kg,2588,3392,SUP0085,0.0,72,Active
+P0961,Goat Meat 1Kg Jumbo,Fresh Produce,Meat & Fish,Local Butchery,1 kg,6752,9747,SUP0132,0.0,67,Active
+P0962,Pepsi 500Ml Large,Food & Grocery,Beverages,Pepsi,500 ml,958,1278,SUP0002,0.18,91,Active
+P0963,Rice 5Kg Premium Economy,Food & Grocery,Rice & Grains,Pishori,5 kg,15927,21886,SUP0141,0.18,41,Active
+P0964,Body Lotion 400Ml Family Pack,Household,Personal Care,Nivea,400 ml,7296,10344,SUP0091,0.18,68,Discontinued
+P0965,Beef 1Kg Large,Fresh Produce,Meat & Fish,Local Butchery,1 kg,9195,12432,SUP0140,0.0,25,Active
+P0966,Baby Formula 900G Jumbo,Household,Baby Care,Lactogen,900 g,9622,12200,SUP0083,0.18,35,Active
+P0967,Carrots 1Kg Family Pack,Fresh Produce,Vegetables,Local,1 kg,2804,3623,SUP0085,0.0,84,Discontinued
+P0968,Spaghetti 500G Mini Pack,Food & Grocery,Canned & Packaged,Bakhresa,500 g,3015,4151,SUP0147,0.18,77,Active
+P0969,Exercise Book 200Pg Family Pack,Stationery,School & Office,Campaign,1 piece,1265,1697,SUP0022,0.18,96,Active
+P0970,Sharpener Large,Stationery,School & Office,Helix,1 piece,446,557,SUP0113,0.18,80,Active
+P0971,Rice 1Kg Mini Pack,Food & Grocery,Rice & Grains,Pishori,1 kg,1513,2059,SUP0096,0.18,82,Active
+P0972,Baby Food 200G Mini,Household,Baby Care,Cerelac,200 g,7312,10089,SUP0055,0.18,29,Active
+P0973,Exercise Book 48Pg Economy,Stationery,School & Office,Campaign,1 piece,758,1001,SUP0090,0.18,68,Active
+P0974,Crisps 50G Economy,Food & Grocery,Snacks & Confectionery,Lay'S,50 g,617,866,SUP0025,0.18,21,Active
+P0975,Wafers 100G Large,Food & Grocery,Snacks & Confectionery,Loacker,100 g,2044,2645,SUP0072,0.18,22,Active
+P0976,Pen Blue 10-Pack Mini Pack,Stationery,School & Office,Bic,10 pieces,2467,3128,SUP0060,0.18,98,Active
+P0977,Glue Stick 20G Large,Stationery,School & Office,Pritt,20 g,1064,1435,SUP0125,0.18,66,Active
+P0978,Sanitary Pads 14S Mini Pack,Household,Personal Care,Always,14 pieces,5374,6942,SUP0014,0.18,45,Discontinued
+P0979,Frozen Fish 1Kg Economy,Fresh Produce,Meat & Fish,Indian Ocean,1 kg,3837,5009,SUP0035,0.0,84,Active
+P0980,Potatoes 1Kg Large,Fresh Produce,Vegetables,Local,1 kg,1786,2434,SUP0067,0.0,97,Active
+P0981,Cooking Oil 5L Jumbo,Food & Grocery,Cooking Oil & Fats,Golden Fry,5 L,9527,12032,SUP0150,0.18,53,Discontinued
+P0982,Tea Leaves 250G Jumbo,Food & Grocery,Tea & Coffee,Tatepa,250 g,3395,4430,SUP0143,0.18,22,Discontinued
+P0983,Sharpener Mini Pack,Stationery,School & Office,Helix,1 piece,395,513,SUP0113,0.18,91,Active
+P0984,Rice 5Kg Premium Economy,Food & Grocery,Rice & Grains,Pishori,5 kg,11988,17246,SUP0141,0.18,26,Active
+P0985,Macaroni 500G Economy,Food & Grocery,Canned & Packaged,Bakhresa,500 g,2722,3624,SUP0075,0.18,35,Active
+P0986,Shampoo 200Ml Economy,Household,Personal Care,Head & Shoulders,200 ml,5867,8224,SUP0146,0.18,48,Active
+P0987,Detergent 1L Jumbo,Household,Cleaning Supplies,Jemp,1 L,2465,3083,SUP0077,0.18,44,Active
+P0988,Cucumber 1 Piece Mini,Fresh Produce,Vegetables,Local,1 piece,1649,2135,SUP0119,0.0,74,Discontinued
+P0989,Coffee 200G Large,Food & Grocery,Tea & Coffee,Africafe,200 g,2485,3260,SUP0023,0.18,100,Active
+P0990,Beans 1Kg Economy,Food & Grocery,Rice & Grains,Local,1 kg,2906,3646,SUP0117,0.18,100,Discontinued
+P0991,Coffee 100G Large,Food & Grocery,Tea & Coffee,Africafe,100 g,1324,1718,SUP0115,0.18,63,Active
+P0992,Biscuits Chocolate 150G Jumbo,Food & Grocery,Snacks & Confectionery,Azam,150 g,2075,2985,SUP0053,0.18,96,Active
+P0993,Fresh Milk 500Ml Mini Pack,Food & Grocery,Dairy & Eggs,Tanga Fresh,500 ml,1174,1496,SUP0102,0.18,27,Active
+P0994,Lollipops Pack Family Pack,Food & Grocery,Snacks & Confectionery,Chupa Chups,20 pieces,2761,3834,SUP0032,0.18,36,Active
+P0995,Toothpaste 75Ml Mini,Household,Personal Care,Colgate,75 ml,1720,2365,SUP0130,0.18,28,Active
+P0996,Salt 500G Jumbo,Food & Grocery,Sugar & Salt,Mabibo,500 g,198,281,SUP0064,0.18,71,Active
+P0997,Dishwashing Liquid 500Ml Large,Household,Cleaning Supplies,Sunlight,500 ml,4116,5793,SUP0036,0.18,99,Active
+P0998,Cashew Nuts 200G Economy,Food & Grocery,Snacks & Confectionery,Tanzania,200 g,9613,13708,SUP0080,0.18,99,Active
+P0999,Minced Beef 1Kg Mini Pack,Fresh Produce,Meat & Fish,Local Butchery,1 kg,12429,16664,SUP0105,0.0,62,Active
+P1000,Yoghurt 250Ml Mini,Food & Grocery,Dairy & Eggs,Tanga Fresh,250 ml,639,889,SUP0032,0.18,95,Active
